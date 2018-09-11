@@ -1,6 +1,6 @@
-If you / your company are using Hasura GraphQL Engine, please [edit this page](https://github.com/hasura/graphql-engine/wiki/Hasura-GraphQL-Engine-users/_edit) and mark your name. We're really excited to hear from the community.
+If you / your organization are using Hasura GraphQL Engine, please [edit this page](https://github.com/hasura/graphql-engine/wiki/Hasura-GraphQL-Engine-users/_edit) and add a line about your app or org.
 
-- [acePSC](https://play.google.com/store/apps/details?id=com.acepsc.app): An Android app that helps users prepare for govt. recruitement exams in India
+- [acePSC](https://play.google.com/store/apps/details?id=com.acepsc.app): An Android app for Indian govt. recruitement exam test preparation.
 
 - [Deeptracy](https://github.com/BBVA/deeptracy): The Open Security Dependency Analyser Service [[github](https://github.com/BBVA/deeptracy)]
 
