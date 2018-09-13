@@ -10,4 +10,4 @@ If you / your organization are using Hasura GraphQL Engine, please [edit this pa
 
 - [Sketch.sh](https://sketch.sh): Interactive ReasonML sketchbook [[github](https://github.com/Sketch-sh/sketch-sh)]
 
-- [Cherre] (https://cherre.com/): Cherre helps organizations focus on solutions and answers instead of data collection and resolution
+- [Cherre](https://cherre.com/): Cherre helps organizations focus on solutions and answers instead of data collection and resolution
