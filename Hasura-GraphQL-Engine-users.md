@@ -2,7 +2,7 @@ If you / your organization are using Hasura GraphQL Engine, please [edit this pa
 
 - [acePSC](https://play.google.com/store/apps/details?id=com.acepsc.app): An Android app for Indian govt. recruitement exam test preparation.
 
-- [Cherre](https://cherre.com/): Cherre helps organizations focus on solutions and answers instead of data collection and resolution
+- [Cherre](https://cherre.com/): Cherre’s data fusion platform helps organizations focus on solutions and answers instead of real estate data collection and resolution
 
 - [Deeptracy](https://github.com/BBVA/deeptracy): The Open Security Dependency Analyser Service [[github](https://github.com/BBVA/deeptracy)]
 
