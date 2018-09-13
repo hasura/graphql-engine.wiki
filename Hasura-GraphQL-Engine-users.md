@@ -2,6 +2,8 @@ If you / your organization are using Hasura GraphQL Engine, please [edit this pa
 
 - [acePSC](https://play.google.com/store/apps/details?id=com.acepsc.app): An Android app for Indian govt. recruitement exam test preparation.
 
+- [Cherre](https://cherre.com/): Cherre helps organizations focus on solutions and answers instead of data collection and resolution
+
 - [Deeptracy](https://github.com/BBVA/deeptracy): The Open Security Dependency Analyser Service [[github](https://github.com/BBVA/deeptracy)]
 
 - [Saarang](https://saarang.org): Annual cultural festival of Indian Institute of Technology Madras
@@ -10,4 +12,3 @@ If you / your organization are using Hasura GraphQL Engine, please [edit this pa
 
 - [Sketch.sh](https://sketch.sh): Interactive ReasonML sketchbook [[github](https://github.com/Sketch-sh/sketch-sh)]
 
-- [Cherre](https://cherre.com/): Cherre helps organizations focus on solutions and answers instead of data collection and resolution
