@@ -1,6 +1,6 @@
 If you / your organization are using Hasura GraphQL Engine, please [edit this page](https://github.com/hasura/graphql-engine/wiki/Hasura-GraphQL-Engine-users/_edit) and add a line about your app or org.
 
-- [acePSC](https://play.google.com/store/apps/details?id=com.acepsc.app): An Android app for Indian govt. recruitement exam test preparation.
+- [acePSC](https://play.google.com/store/apps/details?id=com.acepsc.app): An Android app for Indian govt. recruitment exam test preparation.
 
 - [Cherre](https://cherre.com/): Cherre’s data fusion platform helps organizations focus on solutions and answers instead of real estate data collection and resolution
 
@@ -11,4 +11,3 @@ If you / your organization are using Hasura GraphQL Engine, please [edit this pa
 - [Sail CI](https://sail.ci/): Cloud native continuous integration platform with unlimited concurrency as standard
 
 - [Sketch.sh](https://sketch.sh): Interactive ReasonML sketchbook [[github](https://github.com/Sketch-sh/sketch-sh)]
-
