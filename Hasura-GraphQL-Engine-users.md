@@ -6,6 +6,8 @@ If you / your organization are using Hasura GraphQL Engine, please [edit this pa
 
 - [Deeptracy](https://github.com/BBVA/deeptracy): The Open Security Dependency Analyser Service [[github](https://github.com/BBVA/deeptracy)]
 
+- [Plutus](https://plutus.it/): With the Plutus Debit card you can make worldwide contactless payments and earn a reward on the Blockchain
+
 - [Saarang](https://saarang.org): Annual cultural festival of Indian Institute of Technology Madras
 
 - [Sail CI](https://sail.ci/): Cloud native continuous integration platform with unlimited concurrency as standard
