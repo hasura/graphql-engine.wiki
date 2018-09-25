@@ -4,7 +4,7 @@ If you / your organization are using Hasura GraphQL Engine, please [edit this pa
 
 - [Cherre](https://cherre.com/): Cherre’s data fusion platform helps organizations focus on solutions and answers instead of real estate data collection and resolution
 
-- [Innovation Labs @ BBVA](https://github.com/BBVA/deeptracy): Deeptracy, The Open Security Dependency Analyser Service [[github](https://github.com/BBVA/deeptracy)]
+- [Innovation Labs @ BBVA](https://github.com/BBVA/deeptracy): Deeptracy, the Open Security Dependency Analyser Service [[github](https://github.com/BBVA/deeptracy)]
 
 - [Plutus](https://plutus.it/): With the Plutus Debit card you can make worldwide contactless payments and earn a reward on the Blockchain
 
