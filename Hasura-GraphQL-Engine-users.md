@@ -13,3 +13,5 @@ If you / your organization are using Hasura GraphQL Engine, please [edit this pa
 - [Sail CI](https://sail.ci/): Cloud native continuous integration platform with unlimited concurrency as standard
 
 - [Sketch.sh](https://sketch.sh): Interactive ReasonML sketchbook [[github](https://github.com/Sketch-sh/sketch-sh)]
+
+- [WalkIn](https://getwalk.in/): Using for internal MVPs for new product
