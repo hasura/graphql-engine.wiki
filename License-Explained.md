@@ -1,6 +1,6 @@
 The Hasura GraphQL Engine is available under the [GNU Affero General Public License v3](https://www.gnu.org/licenses/agpl-3.0.en.html) (AGPL-3.0) to ensure that enhancements to the project are made available to the community. EdX, Neo4j and CKAN are examples of other software available under AGPL-3.0.
 
-:information_source: **Commercial licenses** are available on request. Typically, they come bundled with support plans and SLAs. Please feel free to contact us at build@hasura.io or on our [website chat](https://hasura.io).
+:information_source: **Commercial licenses** are available on request, if you do not wish to use the Hasura GraphQL Engine under the AGPL license. Typically, they come bundled with support plans and SLAs. Please feel free to contact us at build@hasura.io or on our [website chat](https://hasura.io).
 
 The AGPL-3.0 is a free, copyleft license for software and other kinds of works, specifically designed to ensure cooperation with the community in the case of network server software. 
 
