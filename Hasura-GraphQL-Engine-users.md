@@ -17,3 +17,5 @@ If you / your organization are using Hasura GraphQL Engine, please [edit this pa
 - [WalkIn](https://getwalk.in/): Using for internal MVPs for new product
 
 - [Zeppelin](https://www.zeppelin.co.jp/): Internally used by the growth team to build MVP and new products
+
+- [Fastcup](https://cs.fastcup.io/): An eSports matchmaking & tournament platform for popular games - CS:GO, CS 1.6, Dota2, PUBG, etc. 
