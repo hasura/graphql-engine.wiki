@@ -2,7 +2,7 @@ The Hasura Community Wiki is a collection of articles, tools and other
 contributions made by the Hasura community.
 
 If you would like to add a link to this Wiki, you can
-[edit this page](https://github.com/hasura/graphql-engine/wiki/community/edit).
+[edit this page](https://github.com/hasura/graphql-engine/wiki/Community/_edit).
 
 **Table of contents**
 - [Articles](#articles)
