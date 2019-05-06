@@ -19,6 +19,8 @@ If you would like to add a link to this Wiki, you can
 
 A list of articles written about the Hasura GraphQL Engine.
 
+- [Building a Real-time Game of Thrones Voting App with GraphQL and Chart.js](https://dev.to/malgamves/building-a-real-time-game-of-thrones-voting-app-with-graphql-and-chart-js-37ma) by [Daniel Phiri](https://twitter.com/malgamves)
+- [Flutter + GraphQL with Hasura](https://blog.geekyants.com/flutter-graphql-with-hasura-d4d0b34621da) by [Raja Jain](https://twitter.com/rajajain08)
 - [How to install CapRover, and then Hasura, from scratch](https://medium.com/@carlosmontesino/how-to-start-using-hasura-and-caprover-64101e6ec9a2) by [Carlos Montesino](https://medium.com/@carlosmontesino).
 - [Modelling teams and user security with Hasura](https://dev.to/lineup-ninja/modelling-teams-and-user-security-with-hasura-204i) by [Gordon Johnston](https://dev.to/elgordino).
 - [Deploying Hasura on AWS with Fargate, RDS and Terraform ](https://dev.to/lineup-ninja/deploying-hasura-on-aws-with-fargate-rds-and-terraform-4gk7)by [Gordon Johnston](https://dev.to/elgordino).
