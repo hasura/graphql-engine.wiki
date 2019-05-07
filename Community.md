@@ -19,8 +19,8 @@ If you would like to add a link to this Wiki, you can
 
 A list of articles written about the Hasura GraphQL Engine.
 
-- [Building a Real-time Game of Thrones Voting App with GraphQL and Chart.js](https://dev.to/malgamves/building-a-real-time-game-of-thrones-voting-app-with-graphql-and-chart-js-37ma) by [Daniel Phiri](https://twitter.com/malgamves)
-- [Flutter + GraphQL with Hasura](https://blog.geekyants.com/flutter-graphql-with-hasura-d4d0b34621da) by [Raja Jain](https://twitter.com/rajajain08)
+- [Building a Real-time Game of Thrones Voting App with GraphQL and Chart.js](https://dev.to/malgamves/building-a-real-time-game-of-thrones-voting-app-with-graphql-and-chart-js-37ma) by [Daniel Phiri](https://twitter.com/malgamves).
+- [Flutter + GraphQL with Hasura](https://blog.geekyants.com/flutter-graphql-with-hasura-d4d0b34621da) by [Raja Jain](https://twitter.com/rajajain08).
 - [How to install CapRover, and then Hasura, from scratch](https://medium.com/@carlosmontesino/how-to-start-using-hasura-and-caprover-64101e6ec9a2) by [Carlos Montesino](https://medium.com/@carlosmontesino).
 - [Modelling teams and user security with Hasura](https://dev.to/lineup-ninja/modelling-teams-and-user-security-with-hasura-204i) by [Gordon Johnston](https://dev.to/elgordino).
 - [Deploying Hasura on AWS with Fargate, RDS and Terraform ](https://dev.to/lineup-ninja/deploying-hasura-on-aws-with-fargate-rds-and-terraform-4gk7)by [Gordon Johnston](https://dev.to/elgordino).
@@ -28,14 +28,15 @@ A list of articles written about the Hasura GraphQL Engine.
 - [Use GraphQL with Hasura and Azure Database for PostgreSQL](https://azure.microsoft.com/en-us/blog/use-graphql-with-hasura-and-azure-database-for-postgresql/) by [Sunil Kamath](https://twitter.com/kamathsun).
 - [How to integrate Next.js and Hasura ](https://hackernoon.com/how-to-integrate-next-js-and-hasura-4a964424db6d)by [Aswin VB](https://hackernoon.com/@aswinvb).
 - [Kickstart your GraphQL API with Hasura](https://www.vincit.com/blog/kickstart-your-graphql-api-with-hasura) by [Turkka Mannila](https://github.com/Turee?tab=repositories).
-- [Making a login app using React-native and Hasura without Redux](https://codeburst.io/making-a-login-app-using-react-native-and-hasura-without-redux-bb31d102038d) by [Divyanshu Kumar](https://codeburst.io/@divyanshukumarg)
-- [Beginner’s guide to GraphQL API ](https://medium.com/@marion.schleifer/beginners-guide-to-graphql-api-d5ec68c69f69)by [Marion Schleifer](https://twitter.com/rubydwarf)
-- [How to connect your GraphQL API to your Vue.js frontend ](https://medium.com/@marion.schleifer/how-to-connect-your-graphql-api-to-your-vuejs-frontend-61d8e8e455db)by [Marion Schleifer](https://twitter.com/rubydwarf)
-- [How to add a GraphQL API to dev.to in a few minutes ](https://dev.to/rhymes/how-to-add-a-graphql-api-to-devto-in-a-few-minutes-10a9)by [rhymes](https://twitter.com/rhymes_)
-- [Deploying Basic serverLess React App with Hasura GraphQL Engine ](https://medium.com/@himanshu.dixit/deploying-basic-serverless-react-app-with-hasura-graphql-engine-4d60228628de)by [Himanshu Dixit](https://medium.com/@himanshu.dixit).
+- [Making a login app using React-native and Hasura without Redux](https://codeburst.io/making-a-login-app-using-react-native-and-hasura-without-redux-bb31d102038d) by [Divyanshu Kumar](https://codeburst.io/@divyanshukumarg).
+- [Beginner’s guide to GraphQL API ](https://medium.com/@marion.schleifer/beginners-guide-to-graphql-api-d5ec68c69f69)by [Marion Schleifer](https://twitter.com/rubydwarf).
+- [How to connect your GraphQL API to your Vue.js frontend ](https://medium.com/@marion.schleifer/how-to-connect-your-graphql-api-to-your-vuejs-frontend-61d8e8e455db)by [Marion Schleifer](https://twitter.com/rubydwarf).
+- [How to add a GraphQL API to dev.to in a few minutes ](https://dev.to/rhymes/how-to-add-a-graphql-api-to-devto-in-a-few-minutes-10a9)by [rhymes](https://twitter.com/rhymes_).
+- [Deploying Basic serverLess React App with Hasura GraphQL Engine](https://medium.com/@himanshu.dixit/deploying-basic-serverless-react-app-with-hasura-graphql-engine-4d60228628de)by [Himanshu Dixit](https://medium.com/@himanshu.dixit).
 - [Django JWT authentication with the Hasura GraphQL Engine](https://medium.com/@sejuba/django-jwt-authentication-with-hasura-graphql-engine-e522b2c90869) by [Olawepo Olayemi](https://medium.com/@sejuba).
 - [How to test GraphQL for correctness on Hasura using OnlineOrNot](https://onlineornot.com/blog/test-graphql-correctness-on-hasura) by [Max Rozen](https://maxrozen.com/).
 - [Auth for Hasura GraphQL Engine with Firebase](https://apvarun.com/firebase-graphql-engine-auth/) by [Varun A P](https://twitter.com/@apvarun).
+- [Integrating Hasura’s GraphQL Engine into our React Application](https://mixstersite.wordpress.com/2019/02/18/tutorialreactjs-hasuragraphql-apollo-firebase/) by [Vipul Gupta](https://twitter.com/vipulgupta2048).
 
 # Articles in other languages
 
