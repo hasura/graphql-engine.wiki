@@ -19,6 +19,8 @@ If you would like to add a link to this Wiki, you can
 
 A list of articles written about the Hasura GraphQL Engine.
 
+
+- [elm + elm-graphql + Hasura = ❤](https://medium.com/@tibastral/elm-elm-graphql-hasura-47a07276af3a) by [Thibaut Assus](https://twitter.com/tibastral).
 - [Hasura GraphQL - First impressions](https://wetainment.com/articles/hasura-impression/) by [Christoph Benjamin Weber](https://twitter.com/kriswep).
 - [Building a Real-time Game of Thrones Voting App with GraphQL and Chart.js](https://dev.to/malgamves/building-a-real-time-game-of-thrones-voting-app-with-graphql-and-chart-js-37ma) by [Daniel Phiri](https://twitter.com/malgamves).
 - [Flutter + GraphQL with Hasura](https://blog.geekyants.com/flutter-graphql-with-hasura-d4d0b34621da) by [Raja Jain](https://twitter.com/rajajain08).
