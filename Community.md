@@ -103,6 +103,7 @@ built by the community.
 - [passportjs-jwt-roles](https://github.com/hasura/graphql-engine/tree/master/community/boilerplates/auth-servers/passportjs-jwt-roles): A sample auth JWT service for authenticating requests to the Hasura GraphQL Engine by [plmercereau](https://github.com/plmercereau).
 - [Hasura-aws](https://github.com/rayraegah/hasura-aws): A Terraform module to deploy Hasura graphql engine on AWS by [Rayraegah](https://github.com/Rayraegah).
 - [Hasura-django-migration](https://github.com/heyrict/hasura-django-migration): An example of migrating a[ ](https://twitter.com/hashtag/django?src=hash)Django API to Hasura, with a custom JWT auth server by [heyrict](https://github.com/heyrict).
+- [Docker Compose Quickstart](https://github.com/sander-io/hasura-jwt-auth/tree/master/quickstart): Simple boilerplate from the Hasura PGJWT scripts with initial schema defined.
 
 # Talks / Videos about Hasura
 
