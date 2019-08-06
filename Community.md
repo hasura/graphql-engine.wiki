@@ -104,7 +104,7 @@ built by the community.
 - [Hasura-aws](https://github.com/rayraegah/hasura-aws): A Terraform module to deploy Hasura graphql engine on AWS by [Rayraegah](https://github.com/Rayraegah).
 - [Hasura-django-migration](https://github.com/heyrict/hasura-django-migration): An example of migrating a[ ](https://twitter.com/hashtag/django?src=hash)Django API to Hasura, with a custom JWT auth server by [heyrict](https://github.com/heyrict).
 - [Docker Compose Quickstart](https://github.com/sander-io/hasura-jwt-auth/tree/master/quickstart): Simple boilerplate from the Hasura PGJWT scripts with initial schema defined.
-- [Hasura Deployment using Ansible[(https://gist.github.com/patrixr/ff6594adf82025354e1dedbd765b3f24): Gist on instant deployment of Hasura to a server using Ansible.
+- [Hasura Deployment using Ansible](https://gist.github.com/patrixr/ff6594adf82025354e1dedbd765b3f24): Gist on instant deployment of Hasura to a server using Ansible.
 
 # Talks / Videos about Hasura
 
