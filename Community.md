@@ -32,6 +32,11 @@ A list of articles written about the Hasura GraphQL Engine.
 - [Use GraphQL with Hasura and Azure Database for PostgreSQL](https://azure.microsoft.com/en-us/blog/use-graphql-with-hasura-and-azure-database-for-postgresql/) by [Sunil Kamath](https://twitter.com/kamathsun).
 - [How to integrate Next.js and Hasura ](https://hackernoon.com/how-to-integrate-next-js-and-hasura-4a964424db6d)by [Aswin VB](https://hackernoon.com/@aswinvb).
 - [Kickstart your GraphQL API with Hasura](https://www.vincit.com/blog/kickstart-your-graphql-api-with-hasura) by [Turkka Mannila](https://github.com/Turee?tab=repositories).
+- [React Native ToDo app with NativeBase, Hasura & Redux](https://blog.nativebase.io/react-native-todo-app-with-nativebase-hasura-redux-721aa7af5e45) by [GeekyAnts](https://blog.nativebase.io/@geekyants).
+- [How to get started with Angular-Hasura Boilerplates](https://medium.com/free-code-camp/todo-boilerplates-with-hasura-on-angular-460db0040b4a) by [Siddhant Srivastav](https://twitter.com/siddhantsme).
+- [Todo App with Hasura GraphQL Engine using Angular 6](https://medium.com/@harshsrivastav123/todo-app-with-hasura-graphql-engine-using-angular-6-aa49957fac19) by [Siddhant Srivastav](https://twitter.com/siddhantsme).
+- [How to build a Dialogflow bot using Hasura](https://medium.com/@pndrgrewal12/how-to-build-a-dialogflow-bot-using-hasura-f6cd9a18530a) by [The Punjabi Geek](https://twitter.com/geekypunjabi).
+- [How to Integrate Next.Js and Hasura](https://medium.com/hackernoon/how-to-integrate-next-js-and-hasura-4a964424db6d) by [Aswin VB](https://twitter.com/aswinvb1).
 - [Making a login app using React-native and Hasura without Redux](https://codeburst.io/making-a-login-app-using-react-native-and-hasura-without-redux-bb31d102038d) by [Divyanshu Kumar](https://codeburst.io/@divyanshukumarg).
 - [Beginner’s guide to GraphQL API ](https://medium.com/@marion.schleifer/beginners-guide-to-graphql-api-d5ec68c69f69)by [Marion Schleifer](https://twitter.com/rubydwarf).
 - [How to connect your GraphQL API to your Vue.js frontend ](https://medium.com/@marion.schleifer/how-to-connect-your-graphql-api-to-your-vuejs-frontend-61d8e8e455db)by [Marion Schleifer](https://twitter.com/rubydwarf).
@@ -41,6 +46,8 @@ A list of articles written about the Hasura GraphQL Engine.
 - [How to test GraphQL for correctness on Hasura using OnlineOrNot](https://onlineornot.com/blog/test-graphql-correctness-on-hasura) by [Max Rozen](https://maxrozen.com/).
 - [Auth for Hasura GraphQL Engine with Firebase](https://apvarun.com/firebase-graphql-engine-auth/) by [Varun A P](https://twitter.com/@apvarun).
 - [Integrating Hasura’s GraphQL Engine into our React Application](https://mixstersite.wordpress.com/2019/02/18/tutorialreactjs-hasuragraphql-apollo-firebase/) by [Vipul Gupta](https://twitter.com/vipulgupta2048).
+- [Insert multiple relational objects transactionally in Hasura](https://medium.com/@elitasson/insert-multiple-relational-objects-transactionally-in-hasura-2841dd977648) by [Johan Eliasson](https://twitter.com/elitasson).
+
 
 # Articles in other languages
 
