@@ -47,6 +47,7 @@ A list of articles written about the Hasura GraphQL Engine.
 - [Auth for Hasura GraphQL Engine with Firebase](https://apvarun.com/firebase-graphql-engine-auth/) by [Varun A P](https://twitter.com/@apvarun).
 - [Integrating Hasura’s GraphQL Engine into our React Application](https://mixstersite.wordpress.com/2019/02/18/tutorialreactjs-hasuragraphql-apollo-firebase/) by [Vipul Gupta](https://twitter.com/vipulgupta2048).
 - [Insert multiple relational objects transactionally in Hasura](https://medium.com/@elitasson/insert-multiple-relational-objects-transactionally-in-hasura-2841dd977648) by [Johan Eliasson](https://twitter.com/elitasson).
+- [How to get started with Hasura and GraphQL on DigitalOcean](https://nhost.io/blog/how-to-get-started-with-hasura-and-graphql-on-digitalocean) by [Johan Eliasson](https://twitter.com/elitasson).
 
 
 # Articles in other languages
