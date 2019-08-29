@@ -121,6 +121,7 @@ built by the community.
 
 Videos and live talks about the Hasura GraphQL Engine.
 
+- [Building Apps with Real Time GraphQL using Hasura](https://www.youtube.com/watch?v=UTmCPEtxALk) by [Bart Verkoeijen] (https://twitter.com/bgever).
 - [Firebase to GraphQL: Migrating your Database](https://www.youtube.com/watch?v=E7fbcu2IT3k) by [Daniel Phiri](https://twitter.com/malgamves).
 - [How To Connect GraphQL To Your Vuejs With Hasura](https://www.youtube.com/channel/UCshZ3rdoCLjDYuTR_RBubzw) by [Erik Hanchett](https://www.youtube.com/channel/UCshZ3rdoCLjDYuTR_RBubzw).
 - [Setting up Hasura / Postgres on Docker and running the "realtime-poll" example](https://www.youtube.com/watch?v=D5GxXwOJ4w4) by [Stacey on Software](https://www.youtube.com/channel/UCF03D4B1S_hJr6ZPnpGix4w).
