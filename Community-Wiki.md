@@ -28,7 +28,7 @@ Want to contribute to the Hasura community? Here’s all the ways you can get in
 
 If you are organizing a meetup or a conference and are looking out for sponsorship, fill out [this form](https://github.com/hasura/graphql-engine/wiki/Community) and we’ll get back to you. 
 
-If you feel like you can contribute in a way we haven't covered or you can bring an interesting skillset to the community, drop me a message at harsha@hasura.io - I'll help you figure out how you can get involved. 
+If you feel like you can contribute in a way we haven't covered or you can bring an interesting skillset to the community, drop me a message at harsha@hasura.io. I'll help you figure out how you can get involved. 
 
 We can't wait to see what you do!
 
