@@ -5,7 +5,7 @@ If you would like to add a link to this Wiki, you can
 [edit this page](https://github.com/hasura/graphql-engine/wiki/Community/_edit).
 
 **Table of contents**
-- [Community Guide](#community)
+- [Community Guide](#community guide)
 - [Articles](#articles)
 - [Articles in other languages](#articles-in-other-languages)
   - [Japanese](#japanese)
