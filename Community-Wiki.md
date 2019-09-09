@@ -22,7 +22,7 @@ Want to contribute to the Hasura community? Here’s all the ways you can get in
 
 * **Submit PRs:** Check out our [contributing guide](https://github.com/hasura/graphql-engine/blob/master/CONTRIBUTING.md) to see how you can work on the GraphQL Engine directly. 
 * **Translations:** [Help us](https://docs.google.com/forms/d/e/1FAIpQLSfZ06Bdl6j_ksEDa2ir0iWKOodtnE3_Zwxv-V5HNu98HEEwNQ/viewform?usp=sf_link) translate Hasura's Readme or Docs.
-* **Publish a blogpost:** If you enjoy writing you should check out the Technical Writer Program.  You can write articles about working with the GraphQL Engine or in-depth GraphQL blog posts and we'll compensate you for each article we publish.
+* **Publish a blogpost:** If you enjoy writing you should check out the [Technical Writer Program](https://blog.hasura.io/the-hasura-technical-writer-program/).  You can write articles about working with the GraphQL Engine or in-depth GraphQL blog posts and we'll compensate you for each article we publish.
 * **Speak at an event:** Let us know if you’re talking about Hasura at a meetup or conference. We'll help you out with slides, collateral and even send you swag to help represent.
 * **Get on Discord:** However you choose to get involved with the community, the one thing you should do is get on our Discord Channel! It's HQ for all of Hasura's community / support activities. It's the best way to interact with us and other community members in realtime.
 
