@@ -129,7 +129,7 @@ Videos and live talks about the Hasura GraphQL Engine.
 
 # How to Contribute
 
-Want to contribute to the Hasura community? Here’s all the ways you can get involved:
+The Hasura community is growing everyday and we'd love for you to help out! Here are all the ways you can get in which you can get involved:
 
 * **Submit PRs:** Check out our [contributing guide](https://github.com/hasura/graphql-engine/blob/master/CONTRIBUTING.md) to see how you can work on the GraphQL Engine directly. 
 * **Translations:** [Help us](https://docs.google.com/forms/d/e/1FAIpQLSfZ06Bdl6j_ksEDa2ir0iWKOodtnE3_Zwxv-V5HNu98HEEwNQ/viewform?usp=sf_link) translate Hasura's Readme or Docs.
