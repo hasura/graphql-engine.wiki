@@ -26,7 +26,7 @@ Want to contribute to the Hasura community? Here’s all the ways you can get in
 * **Speak at an event:** [Let us know](https://docs.google.com/forms/d/e/1FAIpQLSfsZRo-GNUB09ev0jyYwFX_APfKpVT-Ym9UI1rsdb0I34YcFQ/viewform?usp=sf_link) if you’re talking about Hasura at a meetup or conference. We'll help you out with slides, collateral and even send you swag to help represent.
 * **Get on Discord:** However you choose to get involved with the community, the one thing you should do is get on our [Discord Channel](https://discordapp.com/invite/hasura)! It's HQ for all of Hasura's community / support activities. It's the best way to interact with us and other community members in realtime.
 
-If you are organizing a **meetup** or a **conference** and are looking out for sponsorship, fill out [this form](https://github.com/hasura/graphql-engine/wiki/Community) and we’ll get back to you. 
+If you are **organizing a meetup or conference** and are looking out for sponsorship, fill out [this form](https://github.com/hasura/graphql-engine/wiki/Community) and we’ll get back to you. 
 
 If you feel like you can contribute in a way we haven't covered or you can bring an interesting skillset to the community, drop me a message at harsha@hasura.io. I'll help you figure out how you can get involved. 
 
