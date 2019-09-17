@@ -20,6 +20,7 @@ If you would like to add a link to this Wiki, you can
 
 A list of articles written about the Hasura GraphQL Engine.
 
+- [How I scale Firebase (by migrating to graphQL)? And speed up my development by 10x](https://medium.com/@clapie.florent/how-i-scale-firebase-by-migrating-to-graphql-and-speed-up-my-development-by-10x-200b4a3068a0) by  [Florent CLAPIÉ](https://github.com/florent1933)
 - [GraphQL subscriptions with Apollo Client React Hooks and Hasura](https://medium.com/@cbartling/graphql-subscriptions-with-apollo-client-react-hooks-and-hasura-20f67d98be4c) by  [Christopher Bartling](https://twitter.com/cbartling).
 - [How Hasura saved us $50,000](https://medium.com/cresta-engineering/how-hasura-saved-us-50-000-7cfe8e7909e9) by  [Brandon Paquette](https://twitter.com/brandonmp44).
 - [The history behind nhost.io (From old PHP/MySQL to the worlds most modern web app stack with Hasura and GraphQL.)](https://nhost.io/blog/the-history-behind-nhost-io) by [Johan Eliasson](https://twitter.com/elitasson).
