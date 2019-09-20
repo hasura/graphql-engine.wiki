@@ -22,7 +22,7 @@ A collection of resources for building Gatsby apps using GraphQL and Hasura.
 - [Quickly build a simple fullstack app using Gatsby and Hasura](https://www.youtube.com/watch?v=Qh-1S4KLo4A) - A talk by [Kim Morano](https://twitter.com/kimberrypi).
 
 
-# Case Studies
+# 🔬Case Studies
 
 - [The Ticket Trap](https://blog.hasura.io/case-study-propublica-illinois/) - An interactive news app that built with Gatsby & Hasura by [Propublica Illinois](https://www.propublica.org/nerds/the-ticket-trap-news-app-front-to-back-david-eads-propublica-illinois). 
 - [Delicious Simplicity](https://blog.hasura.io/case-study-delicious-simplicity/) - A boutique design & development company used Gatsby and Hasura to build a blazing fast static site.
