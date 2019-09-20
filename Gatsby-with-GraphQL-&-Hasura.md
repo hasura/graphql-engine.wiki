@@ -1,7 +1,10 @@
 A collection of resources for using Gatsby with GraphQL and Hasura. 
 
 **Table of contents**
+
 - [Guides](#guides)
+- [# Boilerplates, Sample Apps & Example Code ](## Boilerplates,-sample-apps-&-example-code)
+- [Guides](#)
 
 # Guides
 
