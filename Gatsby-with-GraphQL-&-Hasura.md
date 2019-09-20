@@ -22,8 +22,8 @@ A collection of resources for using Gatsby with GraphQL and Hasura.
 
 # Case Studies
 
-- [The Ticket Trap] (https://blog.hasura.io/case-study-propublica-illinois/) - An interactive news app that built with Gatsby & Hasura by [Propublica Illinois](https://www.propublica.org/nerds/the-ticket-trap-news-app-front-to-back-david-eads-propublica-illinois). 
-- [Delicious Simplicity] (https://blog.hasura.io/case-study-delicious-simplicity/) - A boutique design & development company used Gatsby and Hasura to build a blazing fast static site.
+- [The Ticket Trap](https://blog.hasura.io/case-study-propublica-illinois/) - An interactive news app that built with Gatsby & Hasura by [Propublica Illinois](https://www.propublica.org/nerds/the-ticket-trap-news-app-front-to-back-david-eads-propublica-illinois). 
+- [Delicious Simplicity](https://blog.hasura.io/case-study-delicious-simplicity/) - A boutique design & development company used Gatsby and Hasura to build a blazing fast static site.
 
 # Misc
 
