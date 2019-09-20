@@ -15,4 +15,4 @@ A collection of resources for using Gatsby with GraphQL and Hasura.
 - [A boilerplate to get started with Gatsby using Hasura GraphQL engine as a CMS & postgres as a database](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/gatsby-postgres-graphql)
 - [A Gatsby starter for Hasura](https://www.gatsbyjs.org/starters/ksmorano/gatsby-hasura-starter/)
 - [A sample music playlist app](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/gatsby-contentful-auth0) - This is a sample app built for the music playlist guide using Gatsby, Contentful and Hasura Remote Joins.
-- [Blog w/Realtime Comments Using Hasura + Gatsby](https://github.com/jlengstorf/gatsby-hasura-realtime-app) - This is the code from the realtime app guide by Jason Lengstorf and Vladimir Novick. 
+- [Blog w/Realtime Comments Using Hasura + Gatsby](https://github.com/jlengstorf/gatsby-hasura-realtime-app) - This is the code for the app built by Jason Lengstorf and Vladimir Novick for their realtime web app guide. 
