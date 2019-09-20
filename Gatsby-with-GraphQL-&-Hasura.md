@@ -28,4 +28,4 @@ A collection of resources for using Gatsby with GraphQL and Hasura.
 
 # Misc
 
-- [gatsby-gitbook-starter](https://github.com/hasura/gatsby-gitbook-starter) - Generate GitBook style modern docs/tutorial websites using Gatsby + MDX.
+- [gatsby-gitbook-starter](https://github.com/hasura/gatsby-gitbook-starter) - Generate GitBook style modern docs/tutorial websites using Gatsby + MDX. Made by [Praveen Durairaj](https://twitter.com/praveenweb/).
