@@ -16,3 +16,12 @@ A collection of resources for using Gatsby with GraphQL and Hasura.
 - [A Gatsby starter for Hasura](https://www.gatsbyjs.org/starters/ksmorano/gatsby-hasura-starter/)
 - [A sample music playlist app](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/gatsby-contentful-auth0) - This is a sample app built for the music playlist guide using Gatsby, Contentful and Hasura Remote Joins.
 - [Blog w/Realtime Comments Using Hasura + Gatsby](https://github.com/jlengstorf/gatsby-hasura-realtime-app) - This is the code for the app built by Jason Lengstorf and Vladimir Novick for their realtime web app guide. 
+
+# Case Studies
+
+- [The Ticket Trap] (https://blog.hasura.io/case-study-propublica-illinois/) - An interactive news app that built with Gatsby & Hasura by [Propublica Illinois](https://www.propublica.org/nerds/the-ticket-trap-news-app-front-to-back-david-eads-propublica-illinois). 
+- [Delicious Simplicity] (https://blog.hasura.io/case-study-delicious-simplicity/) - A boutique design & development company used Gatsby and Hasura to build a blazing fast static site.
+
+# Misc
+
+- [gatsby-gitbook-starter](https://github.com/hasura/gatsby-gitbook-starter) - Generate GitBook style modern docs/tutorial websites using Gatsby + MDX.
