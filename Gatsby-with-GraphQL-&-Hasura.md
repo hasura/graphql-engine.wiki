@@ -1,6 +1,6 @@
 A collection of resources for using Gatsby with GraphQL and Hasura. 
 
-***
+**
 
 **Table of contents**
 - [Articles](#articles)
