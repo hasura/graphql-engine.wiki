@@ -7,7 +7,7 @@ A collection of resources for building Gatsby apps using GraphQL and Hasura.
 - [Case Studies](#case-studies)
 - [Themes](#themes)
 
-# Boilerplates, Sample Apps and Example Code 
+# 📚 Boilerplates, Sample Apps and Example Code 
 
 - [A boilerplate to get started with Gatsby using Hasura GraphQL engine as a CMS & postgres as a database](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/gatsby-postgres-graphql) - Made by [Karthik Venkat](https://twitter.com/k_rthik1991).
 - [A Gatsby starter for Hasura](https://www.gatsbyjs.org/starters/ksmorano/gatsby-hasura-starter/) - Made by [Kim Morano](https://twitter.com/kimberrypi).
