@@ -37,7 +37,7 @@ A collection of resources for building Vue apps using GraphQL and Hasura.
 **Videos**
 
 - [Live coding a vueJS app with realtime GraphQL API](https://www.youtube.com/watch?v=VYPECDMM6kk)
-- [Lightweight and blazing fast web applications with Vue JS and the Hasura GraphQL](https://www.youtube.com/watch?v=MxSHwiJV4Ls)
+- [Lightweight and blazing fast web applications with Vue JS and Hasura](https://www.youtube.com/watch?v=MxSHwiJV4Ls)
 - [How To Connect GraphQL To Your Vuejs With Hasura](https://www.youtube.com/watch?v=4TT1N8CWf9c) - by [Erik Hanchett](https://www.youtube.com/channel/UCshZ3rdoCLjDYuTR_RBubzw).
 
 # 🎓 Online Courses 
