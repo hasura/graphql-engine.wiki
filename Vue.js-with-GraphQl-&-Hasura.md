@@ -11,7 +11,7 @@ A collection of resources for building Gatsby apps using GraphQL and Hasura.
 # 🎓 Online Courses 
 
 - [Intro to GraphQL course for Vue Developers](https://learn.hasura.io/graphql/vue/) - A GraphQL course for frontend / fullstack Vue.js developers. It covers GraphQL fundamentals and how to use GraphQL to build fullstack Vue apps in under 2 hours. 
-- [Vue and GraphQL with Hasura video course ](https://dev.to/hasurahq/vue-and-graphql-with-hasura-video-course-3mpp) - An in-depth video course on how to build Vue.js apps using GraphQL and Hasura.
+- [Vue and GraphQL with Hasura](https://dev.to/hasurahq/vue-and-graphql-with-hasura-video-course-3mpp) - An in-depth video course on how to build Vue.js apps using GraphQL and Hasura.
 
 # 📚 Sample Apps and Boilerplates
 **Sample Apps**
