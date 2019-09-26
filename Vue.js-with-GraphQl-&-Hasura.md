@@ -34,13 +34,13 @@ A collection of resources for building Gatsby apps using GraphQL and Hasura.
 - [Building a Progressive Todo Web App with Vuetify, Vuex and GraphQL](https://blog.hasura.io/building-progressive-todo-web-app-with-vuetify-vuex-graphql/)
 - [Build and Deploy Vue.js Static Sites using Gridsome and GraphQL](https://blog.hasura.io/build-deploy-vuejs-static-sites-gridsome-graphql/)
 - [Add Authentication and Authorization to Vue.js Apps with Auth0 and GraphQL](https://blog.hasura.io/add-authentication-and-authorization-to-vue-js-apps-with-auth0-graphql/) 
-- [Realtime Chat app with Vue and Hasura](https://dev.to/hasurahq/realtime-chat-app-with-vue-and-hasura-202h) - by [Vladimir Novick](https://twitter.com/VladimirNovick)
+- [Realtime Chat app with Vue and Hasura](https://dev.to/hasurahq/realtime-chat-app-with-vue-and-hasura-202h)
 
 **Videos**
 
-- [How To Connect GraphQL To Your Vuejs With Hasura](https://www.youtube.com/watch?v=4TT1N8CWf9c) - by [Erik Hanchett](https://www.youtube.com/channel/UCshZ3rdoCLjDYuTR_RBubzw).
 - [Live coding a vueJS app with realtime GraphQL API](https://www.youtube.com/watch?v=VYPECDMM6kk)
 - [Lightweight and blazing fast web applications with Vue JS and the Hasura GraphQL](https://www.youtube.com/watch?v=MxSHwiJV4Ls)
+- [How To Connect GraphQL To Your Vuejs With Hasura](https://www.youtube.com/watch?v=4TT1N8CWf9c) - by [Erik Hanchett](https://www.youtube.com/channel/UCshZ3rdoCLjDYuTR_RBubzw).
 
 
 # 🗣️Translations
