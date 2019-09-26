@@ -4,7 +4,7 @@ A collection of resources for building Vue apps using GraphQL and Hasura.
 
 - [Sample Apps and Boilerplates](#-sample-apps-and-boilerplates)
 - [Blogposts and Videos](#%EF%B8%8F-blogposts-and-videos-%EF%B8%8F)
-- [Online Courses](##-online-courses)
+- [Online Courses](#-online-courses)
 - [Translations](#%EF%B8%8Ftranslations)
 - [Awesome Lists](#-awesome-lists)
 
