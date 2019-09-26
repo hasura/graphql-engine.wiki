@@ -17,12 +17,12 @@ A collection of resources for building Gatsby apps using GraphQL and Hasura.
 
 # ✍️ Blogposts and Videos 📽️ 
 
-- [How to connect your GraphQL API to your VueJS Frontend] (https://medium.com/@marion.schleifer/how-to-connect-your-graphql-api-to-your-vuejs-frontend-61d8e8e455db) - by [Marion Schleifer](https://twitter.com/rubydwarf).
-- [Create Nuxt.js Universal Apps using GraphQL on Postgres ] (https://blog.hasura.io/create-nuxt-js-universal-apps-using-graphql-on-postgres/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
-- [Build Responsive Cross Platform Vue Apps with Quasar Framework and GraphQL] (https://blog.hasura.io/build-responsive-cross-platform-vue-apps-with-quasar-framework-and-graphql/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
-- [Building a Progressive Todo Web App with Vuetify, Vuex and GraphQL] (https://blog.hasura.io/building-progressive-todo-web-app-with-vuetify-vuex-graphql/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
-- [Build and Deploy Vue.js Static Sites using Gridsome and GraphQL] (https://blog.hasura.io/build-deploy-vuejs-static-sites-gridsome-graphql/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
-- [Add Authentication and Authorization to Vue.js Apps with Auth0 and GraphQL] (https://blog.hasura.io/add-authentication-and-authorization-to-vue-js-apps-with-auth0-graphql/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
+- [How to connect your GraphQL API to your VueJS Frontend](https://medium.com/@marion.schleifer/how-to-connect-your-graphql-api-to-your-vuejs-frontend-61d8e8e455db) - by [Marion Schleifer](https://twitter.com/rubydwarf).
+- [Create Nuxt.js Universal Apps using GraphQL on Postgres ](https://blog.hasura.io/create-nuxt-js-universal-apps-using-graphql-on-postgres/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
+- [Build Responsive Cross Platform Vue Apps with Quasar Framework and GraphQL](https://blog.hasura.io/build-responsive-cross-platform-vue-apps-with-quasar-framework-and-graphql/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
+- [Building a Progressive Todo Web App with Vuetify, Vuex and GraphQL](https://blog.hasura.io/building-progressive-todo-web-app-with-vuetify-vuex-graphql/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
+- [Build and Deploy Vue.js Static Sites using Gridsome and GraphQL](https://blog.hasura.io/build-deploy-vuejs-static-sites-gridsome-graphql/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
+- [Add Authentication and Authorization to Vue.js Apps with Auth0 and GraphQL](https://blog.hasura.io/add-authentication-and-authorization-to-vue-js-apps-with-auth0-graphql/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
 
 
 
