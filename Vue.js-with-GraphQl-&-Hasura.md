@@ -16,28 +16,31 @@ A collection of resources for building Gatsby apps using GraphQL and Hasura.
 # 📚 Boilerplates and Sample Apps
 **Sample Apps**
 
-- [vuetify-vuex-todo-graphql](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/vuetify-vuex-todo-graphql) - Sample app for a progressive todo web App with Vuetify, Vuex, GraphQL and Hasura.
+- [vuetify-vuex-todo-graphql](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/vuetify-vuex-todo-graphql) - Sample app for a progressive todo web app with Vuetify, Vuex, GraphQL and Hasura.
 - [vuejs-auth0-graphql](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/vuejs-auth0-graphql) - A sample app that illustrates authentication and authorization for Vue.js apps using Auth0, GraphQL and Hasura
 - [Realtime Chat using GraphQL Subscriptions & Vue](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/realtime-chat-vue) - A sample group chat app that uses subscriptions in Hasura GraphQL Engine.
 
 **Boilerplates**
 
-- [nuxtjs-postgres-graphql](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/nuxtjs-postgres-graphql) - A Boilerplate to get started with Nuxt.js, Hasura GraphQL engine as CMS and postgres as database
+- [nuxtjs-postgres-graphql](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/nuxtjs-postgres-graphql) - A boilerplate to get started with Nuxt.js, Hasura GraphQL engine as CMS and a Postgres database
 - [quasar-framework-vue-graphql](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/quasar-framework-vue-graphql) - A boilerplate to get started with Quasar Framework, Hasura GraphQL engine as CMS and a Postgres database
 
 # ✍️ Blogposts and Videos 📽️ 
+**Blogposts**
 
-- [How to connect your GraphQL API to your VueJS Frontend](https://medium.com/@marion.schleifer/how-to-connect-your-graphql-api-to-your-vuejs-frontend-61d8e8e455db) - by [Marion Schleifer](https://twitter.com/rubydwarf).
-- [Create Nuxt.js Universal Apps using GraphQL on Postgres ](https://blog.hasura.io/create-nuxt-js-universal-apps-using-graphql-on-postgres/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
-- [Build Responsive Cross Platform Vue Apps with Quasar Framework and GraphQL](https://blog.hasura.io/build-responsive-cross-platform-vue-apps-with-quasar-framework-and-graphql/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
+- [How to connect your GraphQL API to your VueJS Frontend](https://medium.com/@marion.schleifer/how-to-connect-your-graphql-api-to-your-vuejs-frontend-61d8e8e455db)
+- [Create Nuxt.js Universal Apps using GraphQL on Postgres ](https://blog.hasura.io/create-nuxt-js-universal-apps-using-graphql-on-postgres/)
+- [Build Responsive Cross Platform Vue Apps with Quasar Framework and GraphQL](https://blog.hasura.io/build-responsive-cross-platform-vue-apps-with-quasar-framework-and-graphql/)
 - [Building a Progressive Todo Web App with Vuetify, Vuex and GraphQL](https://blog.hasura.io/building-progressive-todo-web-app-with-vuetify-vuex-graphql/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
 - [Build and Deploy Vue.js Static Sites using Gridsome and GraphQL](https://blog.hasura.io/build-deploy-vuejs-static-sites-gridsome-graphql/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
 - [Add Authentication and Authorization to Vue.js Apps with Auth0 and GraphQL](https://blog.hasura.io/add-authentication-and-authorization-to-vue-js-apps-with-auth0-graphql/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
 - [Realtime Chat app with Vue and Hasura](https://dev.to/hasurahq/realtime-chat-app-with-vue-and-hasura-202h) - by [Vladimir Novick](https://twitter.com/VladimirNovick).
-- [How To Connect GraphQL To Your Vuejs With Hasura](https://www.youtube.com/watch?v=4TT1N8CWf9c) - A video by [Erik Hanchett](https://www.youtube.com/channel/UCshZ3rdoCLjDYuTR_RBubzw).
-- [Live coding a vueJS app with realtime GraphQL API](https://www.youtube.com/watch?v=VYPECDMM6kk) - by [Vladimir Novick](https://twitter.com/VladimirNovick).
-- [Lightweight and blazing fast web applications with Vue JS and the Hasura GraphQL](https://www.youtube.com/watch?v=MxSHwiJV4Ls) - by [Marion Schleifer](https://twitter.com/rubydwarf).
 
+**Videos**
+
+- [How To Connect GraphQL To Your Vuejs With Hasura](https://www.youtube.com/watch?v=4TT1N8CWf9c) - by [Erik Hanchett](https://www.youtube.com/channel/UCshZ3rdoCLjDYuTR_RBubzw).
+- [Live coding a vueJS app with realtime GraphQL API](https://www.youtube.com/watch?v=VYPECDMM6kk)
+- [Lightweight and blazing fast web applications with Vue JS and the Hasura GraphQL](https://www.youtube.com/watch?v=MxSHwiJV4Ls)
 
 
 # 🗣️Translations
