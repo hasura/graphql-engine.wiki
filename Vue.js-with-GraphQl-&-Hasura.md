@@ -1,4 +1,4 @@
-A collection of resources for building Gatsby apps using GraphQL and Hasura. 
+A collection of resources for building Vue apps using GraphQL and Hasura. 
 
 # Table of contents
 
