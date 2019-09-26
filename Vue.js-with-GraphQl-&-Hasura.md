@@ -45,8 +45,8 @@ A collection of resources for building Vue apps using GraphQL and Hasura.
 # 🗣️Translations
 **Japanese Translations**
 
-- [Add Authentication and Authorization to Vue.js Apps with Auth0 and GraphQL](https://medium.com/@takeshiamano/vue-js%E3%82%A2%E3%83%97%E3%83%AA%E3%81%ABauth0%E3%81%A8graphql%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E8%AA%8D%E8%A8%BC%E3%81%A8%E6%89%BF%E8%AA%8D%E3%82%92%E8%BF%BD%E5%8A%A0-bd3c9c5f3caa)
-- [How to connect your GraphQL API to your VueJS Frontend](https://medium.com/@takeshiamano/graphql-api%E3%82%92vuejs%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%82%A8%E3%83%B3%E3%83%89%E3%81%AB%E6%8E%A5%E7%B6%9A%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95-545e06421a7e)
+- [Add Authentication and Authorization to Vue.js Apps with Auth0 and GraphQL](https://medium.com/@takeshiamano/vue-js%E3%82%A2%E3%83%97%E3%83%AA%E3%81%ABauth0%E3%81%A8graphql%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E8%AA%8D%E8%A8%BC%E3%81%A8%E6%89%BF%E8%AA%8D%E3%82%92%E8%BF%BD%E5%8A%A0-bd3c9c5f3caa) - by [Takeshi Amano](https://twitter.com/moksahero)
+- [How to connect your GraphQL API to your VueJS Frontend](https://medium.com/@takeshiamano/graphql-api%E3%82%92vuejs%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%82%A8%E3%83%B3%E3%83%89%E3%81%AB%E6%8E%A5%E7%B6%9A%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95-545e06421a7e) - by [Takeshi Amano](https://twitter.com/moksahero)
 
 # 😎 Awesome Lists
 
