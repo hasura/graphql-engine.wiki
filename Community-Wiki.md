@@ -64,7 +64,7 @@ English.
 
 - [Case Study: A Fortune 500 Healthcare Company](https://medium.com/@takeshiamano/%E3%82%B1%E3%83%BC%E3%82%B9%E3%82%B9%E3%82%BF%E3%83%87%E3%82%A3-fortune-500-%E3%83%98%E3%83%AB%E3%82%B9%E3%82%B1%E3%82%A2%E4%BC%81%E6%A5%AD-96cdb8dd85ce) translated by [Takeshi Amano](https://github.com/moksahero/).
 - [Add Authentication and Authorization to Vue.js Apps with Auth0 and GraphQL](https://blog.hasura.io/add-authentication-and-authorization-to-vue-js-apps-with-auth0-graphql/) translated by [Takeshi Amano](https://github.com/moksahero/).
-- [How to connect your GraphQL API to your VueJS Frontend](https://medium.com/@takeshiamano/vue-js%E3%82%A2%E3%83%97%E3%83%AA%E3%81%ABauth0%E3%81%A8graphql%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E8%AA%8D%E8%A8%BC%E3%81%A8%E6%89%BF%E8%AA%8D%E3%82%92%E8%BF%BD%E5%8A%A0-bd3c9c5f3caa) translated by [Takeshi Amano](https://github.com/moksahero/).
+- [How to connect your GraphQL API to your VueJS Frontend](https://medium.com/@takeshiamano/graphql-api%E3%82%92vuejs%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%82%A8%E3%83%B3%E3%83%89%E3%81%AB%E6%8E%A5%E7%B6%9A%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95-545e06421a7e) translated by [Takeshi Amano](https://github.com/moksahero/).
 - [Beginner’s Guide to GraphQL API](https://medium.com/@takeshiamano/graphql-api%E3%81%AE%E5%88%9D%E5%BF%83%E8%80%85%E5%90%91%E3%81%91%E3%82%AC%E3%82%A4%E3%83%89-8038404d198) translated by [Takeshi Amano](https://github.com/moksahero/).
 - [Readme](https://github.com/hasura/graphql-engine/blob/master/translations/README.japanese.md) translated by [Takeshi Amano](https://github.com/moksahero/).
 
