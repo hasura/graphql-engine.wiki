@@ -2,7 +2,7 @@ A collection of resources for building Gatsby apps using GraphQL and Hasura.
 
 # Table of contents
 
-- [Boilerplates, Sample Apps and Example Code ](#-boilerplates-sample-apps-and-example-code)
+- [Boilerplates and Sample Apps](#-boilerplates-and-sample-apps)
 - [Videos and Blogposts](#%EF%B8%8F-videos-and-blogposts-%EF%B8%8F)
 - [Case Studies](#case-studies)
 - [Themes](#themes)
@@ -15,12 +15,15 @@ A collection of resources for building Gatsby apps using GraphQL and Hasura.
 - [A sample app that illustrates authentication and authorization for Vue.js apps using Auth0, GraphQL and Hasura](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/vuejs-auth0-graphql) - Made by [Praveen Durairaj](https://twitter.com/praveenweb/).
 - [Realtime Chat using GraphQL Subscriptions](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/realtime-chat-vue) - A sample group chat app that uses subscriptions in Hasura GraphQL Engine. Made by [Praveen Durairaj](https://twitter.com/praveenweb/).
 
-# 📽️ Videos and Blogposts ✍️
+# ✍️ Blogposts and Videos 📽️ 
 
-- [Build a realtime web app using Gatsby, GraphQL and Hasura](https://www.youtube.com/watch?v=HTEGGndT3zY) - A livestream by [Jason Lengstorf](https://twitter.com/jlengstorf) and [Vladimir Novick](https://twitter.com/vladimirnovick). You can read a blog version of this video [here](https://dev.to/hasurahq/create-a-real-time-web-app-with-hasura-and-gatsby-41fi).   
-- [Add Authentication to a Hasura + Gatsby web app using Auth0 ](https://www.youtube.com/watch?v=2xscUCo4KVs) - A livestream by [Jason Lengstorf](https://twitter.com/jlengstorf) and [Vladimir Novick](https://twitter.com/vladimirnovick). You can read the blog version of this video [here](https://dev.to/hasurahq/adding-authentication-to-hasura-and-gatsby-web-app-with-auth0-4749).
-- [Build a music playlist ppp using Gatsby, Contentful and Hasura Remote Joins](https://blog.hasura.io/building-a-music-playlist-app-with-gatsby-contentful-auth0-hasura) - A guide by [Praveen Durairaj](https://twitter.com/praveenweb/).
-- [Quickly build a simple fullstack app using Gatsby and Hasura](https://www.youtube.com/watch?v=Qh-1S4KLo4A) - A talk by [Kim Morano](https://twitter.com/kimberrypi).
+- [How to connect your GraphQL API to your VueJS Frontend] (https://medium.com/@marion.schleifer/how-to-connect-your-graphql-api-to-your-vuejs-frontend-61d8e8e455db) - by [Marion Schleifer](https://twitter.com/rubydwarf).
+- [Create Nuxt.js Universal Apps using GraphQL on Postgres ] (https://blog.hasura.io/create-nuxt-js-universal-apps-using-graphql-on-postgres/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
+- [Build Responsive Cross Platform Vue Apps with Quasar Framework and GraphQL] (https://blog.hasura.io/build-responsive-cross-platform-vue-apps-with-quasar-framework-and-graphql/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
+- [Building a Progressive Todo Web App with Vuetify, Vuex and GraphQL] (https://blog.hasura.io/building-progressive-todo-web-app-with-vuetify-vuex-graphql/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
+- [Build and Deploy Vue.js Static Sites using Gridsome and GraphQL] (https://blog.hasura.io/build-deploy-vuejs-static-sites-gridsome-graphql/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
+- [Add Authentication and Authorization to Vue.js Apps with Auth0 and GraphQL] (https://blog.hasura.io/add-authentication-and-authorization-to-vue-js-apps-with-auth0-graphql/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
+
 
 
 # 🔬Case Studies
