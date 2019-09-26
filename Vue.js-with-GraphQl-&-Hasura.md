@@ -13,7 +13,7 @@ A collection of resources for building Vue apps using GraphQL and Hasura.
 
 - [vuetify-vuex-todo-graphql](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/vuetify-vuex-todo-graphql) - Sample app for a progressive todo web app with Vuetify, Vuex, GraphQL and Hasura.
 - [vuejs-auth0-graphql](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/vuejs-auth0-graphql) - A sample app that illustrates authentication and authorization for Vue.js apps using Auth0, GraphQL and Hasura
-- [Realtime Chat using GraphQL Subscriptions & Vue](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/realtime-chat-vue) - A sample group chat app that uses subscriptions in Hasura GraphQL Engine.
+- [Realtime Chat using GraphQL Subscriptions & Vue](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/realtime-chat-vue) - A sample group chat app built with Vue that uses subscriptions in Hasura GraphQL Engine.
 
 **Boilerplates**
 
