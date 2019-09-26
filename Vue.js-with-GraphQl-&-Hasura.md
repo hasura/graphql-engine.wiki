@@ -23,14 +23,18 @@ A collection of resources for building Gatsby apps using GraphQL and Hasura.
 - [Building a Progressive Todo Web App with Vuetify, Vuex and GraphQL](https://blog.hasura.io/building-progressive-todo-web-app-with-vuetify-vuex-graphql/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
 - [Build and Deploy Vue.js Static Sites using Gridsome and GraphQL](https://blog.hasura.io/build-deploy-vuejs-static-sites-gridsome-graphql/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
 - [Add Authentication and Authorization to Vue.js Apps with Auth0 and GraphQL](https://blog.hasura.io/add-authentication-and-authorization-to-vue-js-apps-with-auth0-graphql/) - by [Praveen Durairaj](https://twitter.com/praveenweb/).
+- [Realtime Chat app with Vue and Hasura](https://dev.to/hasurahq/realtime-chat-app-with-vue-and-hasura-202h) - by [Vladimir Novick](https://twitter.com/VladimirNovick).
+- [How To Connect GraphQL To Your Vuejs With Hasura](https://www.youtube.com/watch?v=4TT1N8CWf9c) - A video by [Erik Hanchett](https://www.youtube.com/channel/UCshZ3rdoCLjDYuTR_RBubzw).
+- [Live coding a vueJS app with realtime GraphQL API](https://www.youtube.com/watch?v=VYPECDMM6kk) - by [Vladimir Novick](https://twitter.com/VladimirNovick).
+- [Lightweight and blazing fast web applications with Vue JS and the Hasura GraphQL](https://www.youtube.com/watch?v=MxSHwiJV4Ls) - by [Marion Schleifer](https://twitter.com/rubydwarf).
 
 
 
-# 🔬Case Studies
+# 🗣️Translations
 
-- [The Ticket Trap](https://blog.hasura.io/case-study-propublica-illinois/) - An interactive news app that built with Gatsby & Hasura by [Propublica Illinois](https://www.propublica.org/nerds/the-ticket-trap-news-app-front-to-back-david-eads-propublica-illinois). 
-- [Delicious Simplicity](https://blog.hasura.io/case-study-delicious-simplicity/) - A boutique design & development company used Gatsby and Hasura to build a blazing fast static site.
+- [Add Authentication and Authorization to Vue.js Apps with Auth0 and GraphQL](https://medium.com/@takeshiamano/vue-js%E3%82%A2%E3%83%97%E3%83%AA%E3%81%ABauth0%E3%81%A8graphql%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E8%AA%8D%E8%A8%BC%E3%81%A8%E6%89%BF%E8%AA%8D%E3%82%92%E8%BF%BD%E5%8A%A0-bd3c9c5f3caa) - Japanese translation 
+- [How to connect your GraphQL API to your VueJS Frontend](https://medium.com/@takeshiamano/graphql-api%E3%82%92vuejs%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%82%A8%E3%83%B3%E3%83%89%E3%81%AB%E6%8E%A5%E7%B6%9A%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95-545e06421a7e) - Japanese translation 
 
-# Themes
+# 😎 Awesome Lists
 
-- [gatsby-gitbook-starter](https://github.com/hasura/gatsby-gitbook-starter) - Generate GitBook style modern docs/tutorial websites using Gatsby + MDX. Made by [Praveen Durairaj](https://twitter.com/praveenweb/).
+- [Awesome Vue GraphQL](https://github.com/hasura/awesome-vue-graphql) - A curated collection of resources, clients and tools that make working with `GraphQL and Vue.js` awesome
