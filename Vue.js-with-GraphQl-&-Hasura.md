@@ -2,16 +2,11 @@ A collection of resources for building Gatsby apps using GraphQL and Hasura.
 
 # Table of contents
 
-- [Online Courses](##-online-courses)
 - [Sample Apps and Boilerplates](#-sample-apps-and-boilerplates)
 - [Blogposts and Videos](#%EF%B8%8F-blogposts-and-videos-%EF%B8%8F)
+- [Online Courses](##-online-courses)
 - [Translations](#%EF%B8%8Ftranslations)
 - [Awesome Lists](#-awesome-lists)
-
-# 🎓 Online Courses 
-
-- [Intro to GraphQL for Vue Developers](https://learn.hasura.io/graphql/vue/) - A GraphQL course for frontend / fullstack Vue.js developers. It covers GraphQL fundamentals and how to use GraphQL to build fullstack Vue apps in under 2 hours. 
-- [Vue and GraphQL with Hasura](https://dev.to/hasurahq/vue-and-graphql-with-hasura-video-course-3mpp) - An in-depth video course on how to build Vue.js apps using GraphQL and Hasura.
 
 # 📚 Sample Apps and Boilerplates
 **Sample Apps**
@@ -42,6 +37,10 @@ A collection of resources for building Gatsby apps using GraphQL and Hasura.
 - [Lightweight and blazing fast web applications with Vue JS and the Hasura GraphQL](https://www.youtube.com/watch?v=MxSHwiJV4Ls)
 - [How To Connect GraphQL To Your Vuejs With Hasura](https://www.youtube.com/watch?v=4TT1N8CWf9c) - by [Erik Hanchett](https://www.youtube.com/channel/UCshZ3rdoCLjDYuTR_RBubzw).
 
+# 🎓 Online Courses 
+
+- [Intro to GraphQL for Vue Developers](https://learn.hasura.io/graphql/vue/) - A GraphQL course for frontend / fullstack Vue.js developers. It covers GraphQL fundamentals and how to use GraphQL to build fullstack Vue apps in under 2 hours. 
+- [Vue and GraphQL with Hasura](https://dev.to/hasurahq/vue-and-graphql-with-hasura-video-course-3mpp) - An in-depth video course on how to build Vue.js apps using GraphQL and Hasura.
 
 # 🗣️Translations
 **Japanese Translations**
