@@ -30,6 +30,9 @@ A collection of resources for building Vue apps using GraphQL and Hasura.
 - [Build and Deploy Vue.js Static Sites using Gridsome and GraphQL](https://blog.hasura.io/build-deploy-vuejs-static-sites-gridsome-graphql/)
 - [Add Authentication and Authorization to Vue.js Apps with Auth0 and GraphQL](https://blog.hasura.io/add-authentication-and-authorization-to-vue-js-apps-with-auth0-graphql/) 
 - [Realtime Chat app with Vue and Hasura](https://dev.to/hasurahq/realtime-chat-app-with-vue-and-hasura-202h)
+- [Building a Real-time Game of Thrones Voting App with GraphQL, Vue and Chart.js](https://dev.to/malgamves/building-a-real-time-game-of-thrones-voting-app-with-graphql-and-chart-js-37ma) by [Daniel Phiri](https://twitter.com/malgamves)
+- [Vue x Hasura GraphQL](https://medium.com/open-graphql/vue-x-hasura-graphql-d66f585a3ba5) by [Daniel Phiri](https://twitter.com/malgamves)
+
 
 **Videos**
 
