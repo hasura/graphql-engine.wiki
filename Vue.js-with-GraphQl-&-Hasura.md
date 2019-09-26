@@ -10,16 +10,16 @@ A collection of resources for building Gatsby apps using GraphQL and Hasura.
 
 # 🎓 Online Courses 
 
-- [Intro to GraphQL for Vue Developers](https://learn.hasura.io/graphql/vue/) - A GraphQL course for frontend / fullstack Vue.js developers. It covers GraphQL fundamentals and how to use GraphQL to build fullstack Vue apps in under 2 hours. 
+- [Intro to GraphQL course for Vue Developers](https://learn.hasura.io/graphql/vue/) - A GraphQL course for frontend / fullstack Vue.js developers. It covers GraphQL fundamentals and how to use GraphQL to build fullstack Vue apps in under 2 hours. 
 - [Vue and GraphQL with Hasura video course ](https://dev.to/hasurahq/vue-and-graphql-with-hasura-video-course-3mpp) - An in-depth video course on how to build Vue.js apps using GraphQL and Hasura.
 
 # 📚 Boilerplates and Sample Apps
 
-- [Source code for a progressive todo web App with Vuetify, Vuex, GraphQL and Hasura](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/vuetify-vuex-todo-graphql) - Made by [Praveen Durairaj](https://twitter.com/praveenweb/).
-- [Boilerplate to get started with Quasar Framework, Hasura GraphQL engine as CMS and a Postgres database](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/quasar-framework-vue-graphql) - - Made by [Praveen Durairaj](https://twitter.com/praveenweb/).
+- [vuetify-vuex-todo-graphql](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/vuetify-vuex-todo-graphql) - Sample app for a progressive todo web App with Vuetify, Vuex, GraphQL and Hasura.
+- [vuejs-auth0-graphql](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/vuejs-auth0-graphql) - A sample app that illustrates authentication and authorization for Vue.js apps using Auth0, GraphQL and Hasura
+- [Realtime Chat using GraphQL Subscriptions](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/realtime-chat-vue) - A sample group chat app that uses subscriptions in Hasura GraphQL Engine.
 - [Boilerplate to get started with Nuxt.js, Hasura GraphQL engine as CMS and postgres as database](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/nuxtjs-postgres-graphql) - Made by [Praveen Durairaj](https://twitter.com/praveenweb/).
-- [A sample app that illustrates authentication and authorization for Vue.js apps using Auth0, GraphQL and Hasura](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/vuejs-auth0-graphql) - Made by [Praveen Durairaj](https://twitter.com/praveenweb/).
-- [Realtime Chat using GraphQL Subscriptions](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/realtime-chat-vue) - A sample group chat app that uses subscriptions in Hasura GraphQL Engine. Made by [Praveen Durairaj](https://twitter.com/praveenweb/).
+- [Boilerplate to get started with Quasar Framework, Hasura GraphQL engine as CMS and a Postgres database](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/quasar-framework-vue-graphql) - - Made by [Praveen Durairaj](https://twitter.com/praveenweb/).
 
 # ✍️ Blogposts and Videos 📽️ 
 
