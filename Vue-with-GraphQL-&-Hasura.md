@@ -12,13 +12,13 @@ A collection of resources for building Vue apps using GraphQL and Hasura.
 **Sample Apps**
 
 - [vuetify-vuex-todo-graphql](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/vuetify-vuex-todo-graphql) - Sample app for a progressive todo web app with Vuetify, Vuex, GraphQL and Hasura.
-- [vuejs-auth0-graphql](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/vuejs-auth0-graphql) - A sample app that illustrates authentication and authorization for Vue.js apps using Auth0, GraphQL and Hasura
+- [vuejs-auth0-graphql](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/vuejs-auth0-graphql) - A sample app that illustrates authentication and authorization for Vue.js apps using Auth0, GraphQL and Hasura.
 - [Realtime Chat using GraphQL Subscriptions & Vue](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/realtime-chat-vue) - A sample group chat app built with Vue that uses subscriptions in Hasura GraphQL Engine.
 
 **Boilerplates**
 
-- [nuxtjs-postgres-graphql](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/nuxtjs-postgres-graphql) - A boilerplate to get started with Nuxt.js, Hasura GraphQL engine as CMS and a Postgres database
-- [quasar-framework-vue-graphql](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/quasar-framework-vue-graphql) - A boilerplate to get started with Quasar Framework, Hasura GraphQL engine as CMS and a Postgres database
+- [nuxtjs-postgres-graphql](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/nuxtjs-postgres-graphql) - A boilerplate to get started with Nuxt.js, Hasura GraphQL engine as CMS and a Postgres database.
+- [quasar-framework-vue-graphql](https://github.com/hasura/graphql-engine/tree/master/community/sample-apps/quasar-framework-vue-graphql) - A boilerplate to get started with Quasar Framework, Hasura GraphQL engine as CMS and a Postgres database.
 
 # ✍️ Blogposts and Videos 📽️ 
 **Blogposts**
@@ -53,4 +53,4 @@ A collection of resources for building Vue apps using GraphQL and Hasura.
 
 # 😎 Awesome Lists
 
-- [Awesome Vue GraphQL](https://github.com/hasura/awesome-vue-graphql) - A curated collection of resources, clients and tools that make working with `GraphQL and Vue.js` awesome
+- [Awesome Vue GraphQL](https://github.com/hasura/awesome-vue-graphql) - A curated collection of resources, clients and tools that make working with GraphQL and Vue.js awesome.
