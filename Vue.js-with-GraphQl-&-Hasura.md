@@ -3,10 +3,10 @@ A collection of resources for building Gatsby apps using GraphQL and Hasura.
 # Table of contents
 
 - [Online Courses](##-online-courses)
-- [Sample Apps and Boilerplates](#-boilerplates-and-sample-apps)
-- [Blogposts and Videos](#%EF%B8%8F-videos-and-blogposts-%EF%B8%8F)
-- [Translations](#case-studies)
-- [Awesome Lists](#themes)
+- [Sample Apps and Boilerplates](#-sample-apps-and-boilerplates)
+- [Blogposts and Videos](#%EF%B8%8F-blogposts-and-videos-%EF%B8%8F)
+- [Translations](#%EF%B8%8Ftranslations)
+- [Awesome Lists](#-awesome-lists)
 
 # 🎓 Online Courses 
 
