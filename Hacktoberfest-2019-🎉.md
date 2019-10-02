@@ -20,7 +20,7 @@ Once you start working on an issue, you can submit a [draft PR](https://github.b
 
 ### 3. Submit for review
 
-Once the PR is ready for review, mark the PR as "Ready for review" (see how it's done [here](https://github.blog/2019-02-14-introducing-draft-pull-requests/). It will then be reviewed by the team.
+Once the PR is ready for review, mark the PR as "Ready for review" (see how it's done [here](https://github.blog/2019-02-14-introducing-draft-pull-requests/)). It will then be reviewed by the team.
 
 We are looking forward to your contributions.
 
