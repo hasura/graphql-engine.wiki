@@ -1,6 +1,6 @@
 Hi everyone 👋 
 
-We are proud to be part of Hacktoberfest and excited about open source contributions.
+We are proud to be part of Hacktoberfest and excited about open source contributions. Read everything about Hasura & Hacktoberfest [here](https://blog.hasura.io/hasura-joins-hacktoberfest-2019/).
 
 Here are some guidelines for a smooth contribution process, so that we can get your PR merged quickly.
 
