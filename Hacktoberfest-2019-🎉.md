@@ -18,9 +18,9 @@ We labelled the issues suitable for Hacktoberfest contributions with the label `
 
 Once you start working on an issue, you can submit a [draft PR](https://github.blog/2019-02-14-introducing-draft-pull-requests/) and link it in the issue you are working on. This way, other contributors know that this issue is worked on.
 
-### 3. Submit a review
+### 3. Submit for review
 
-Once the PR is ready for review, change the draft PR to a regular PR (see how it's done [here](https://github.blog/2019-02-14-introducing-draft-pull-requests/). It will then be reviewed by the team.
+Once the PR is ready for review, mark the PR as "Ready for review" (see how it's done [here](https://github.blog/2019-02-14-introducing-draft-pull-requests/). It will then be reviewed by the team.
 
 We are looking forward to your contributions.
 
