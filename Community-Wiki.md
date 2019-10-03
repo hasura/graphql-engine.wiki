@@ -20,6 +20,8 @@ If you would like to add a link to this Wiki, you can
 
 A list of articles written about the Hasura GraphQL Engine.
 
+- [How I built an IoT solution using Hasura?](https://medium.com/@soorajshankar/how-i-wrote-an-iot-solution-using-hasura-69f5a99d52f2) by [Sooraj Shankar](https://medium.com/@soorajshankar/how-i-wrote-an-iot-solution-using-hasura-69f5a99d52f2)
+- [Public GraphQL queries with Hasura](https://dev.to/mikewheaton/public-graphql-queries-with-hasura-2n06) by [Mike Wheaton](https://dev.to/mikewheaton)
 - [Public GraphQL queries with Hasura](https://dev.to/mikewheaton/public-graphql-queries-with-hasura-2n06) by [Mike Wheaton](https://dev.to/mikewheaton)
 - [Building a Serverless GraphQL App with Next.js, Hasura and CloudRun](https://medium.com/tactable-blog/building-a-serverless-graphql-app-with-next-js-hasura-and-cloudrun-fb8ca7c5e757) by [Geoff Strickland](https://github.com/geoff448)
 - [How I scale Firebase (by migrating to graphQL)? And speed up my development by 10x](https://medium.com/@clapie.florent/how-i-scale-firebase-by-migrating-to-graphql-and-speed-up-my-development-by-10x-200b4a3068a0) by  [Florent CLAPIÉ](https://github.com/florent1933)
