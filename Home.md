@@ -7,6 +7,6 @@ Welcome to the graphql-engine wiki!
 
 # 🎉 Hacktoberfest 2019 🎉
 
-We are super excited to announce that Hasura is taking part in Hacktoberfest for the second time in a row! We've even added our own challenge this year.
+We are super excited to announce that Hasura is taking part in **Hacktoberfest** for the second time in a row! We've even added our own challenge this year.
 
 Check out [this guide](https://github.com/hasura/graphql-engine/wiki/Hacktoberfest-2019-%F0%9F%8E%89) on how you can participate.
