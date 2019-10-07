@@ -107,6 +107,7 @@ add to the knowledge base of the Hasura GraphQl Engine.
 This is a collection of tools and boilerplates for working with Hasura
 built by the community.
 
+- [nextjs-auth0-hasura](https://github.com/vgrafe/nextjs-auth0-hasura): A boilerplate project for Nextjs + Auth0 + Hasura by [Vincent Grafé](https://github.com/vgrafe).
 - [hasura boilerplate app](https://github.com/kwiss/hasura-boilerplate): A Hasura boilerplate app with koa knex objection passport jwt by [Christophe Dumont](https://twitter.com/christophDumont).
 - [Hasura Backend Plus](https://github.com/elitan/hasura-backend-plus): Auth & Files (S3-compatible Object Storage) for Hasura built by [Johan Eliasson](https://github.com/elitan).
 - [graphql-to-sql](https://github.com/woss/graphql-to-sql): Turn your Prisma GraphQL models into SQL definitions without Prisma server. Made by [Daniel Maricic](https://github.com/woss).
