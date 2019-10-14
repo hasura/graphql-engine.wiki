@@ -127,6 +127,7 @@ built by the community.
 
 Videos and live talks about the Hasura GraphQL Engine.
 
+- [Postgres GraphQL in minutes!](https://www.youtube.com/watch?v=WB_XkqMzrhE) by [ Christian Martins](https://www.youtube.com/channel/UCD8qaJl1dEVQMouPaW1XxVQ).
 - [Realtime APIs Made Easy: Building a Gatsby-GraphQL Stack Using Hasura](https://www.youtube.com/watch?v=Qh-1S4KLo4A) by [Kim Morano](https://twitter.com/kimberrypi).
 - [Building Apps with Realtime GraphQL using Hasura](https://www.youtube.com/watch?v=UTmCPEtxALk) by [Bart Verkoeijen](https://twitter.com/bgever).
 - [Firebase to GraphQL: Migrating your Database](https://www.youtube.com/watch?v=E7fbcu2IT3k) by [Daniel Phiri](https://twitter.com/malgamves).
