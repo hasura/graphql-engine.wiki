@@ -130,6 +130,7 @@ Videos and live talks about the Hasura GraphQL Engine.
 - [Postgres GraphQL in minutes!](https://www.youtube.com/watch?v=WB_XkqMzrhE) by [ Christian Martins](https://www.youtube.com/channel/UCD8qaJl1dEVQMouPaW1XxVQ).
 - [Realtime APIs Made Easy: Building a Gatsby-GraphQL Stack Using Hasura](https://www.youtube.com/watch?v=Qh-1S4KLo4A) by [Kim Morano](https://twitter.com/kimberrypi).
 - [Building Apps with Realtime GraphQL using Hasura](https://www.youtube.com/watch?v=UTmCPEtxALk) by [Bart Verkoeijen](https://twitter.com/bgever).
+- [Moving Fast Without Breaking Things: TypeScript, GraphQL, and the JAMstack](https://www.youtube.com/watch?v=sJuxycnvL88&feature=youtu.be) by [Tadas Antanavicius](https://twitter.com/tadasayy).
 - [Firebase to GraphQL: Migrating your Database](https://www.youtube.com/watch?v=E7fbcu2IT3k) by [Daniel Phiri](https://twitter.com/malgamves).
 - [How To Connect GraphQL To Your Vuejs With Hasura](https://www.youtube.com/channel/UCshZ3rdoCLjDYuTR_RBubzw) by [Erik Hanchett](https://www.youtube.com/channel/UCshZ3rdoCLjDYuTR_RBubzw).
 - [Setting up Hasura / Postgres on Docker and running the "realtime-poll" example](https://www.youtube.com/watch?v=D5GxXwOJ4w4) by [Stacey on Software](https://www.youtube.com/channel/UCF03D4B1S_hJr6ZPnpGix4w).
