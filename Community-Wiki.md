@@ -128,7 +128,7 @@ built by the community.
 # Videos & Podcasts
 
 Videos and live talks about the Hasura GraphQL Engine.
-
+- [Analyzing the British Open with Hasura GraphQL](https://www.youtube.com/watch?v=xX3_NthhZWk) by [Baylor Breaks It Down](https://www.youtube.com/user/ScoobyDooobyD00/about).
 - [Postgres GraphQL in minutes!](https://www.youtube.com/watch?v=WB_XkqMzrhE) by [ Christian Martins](https://www.youtube.com/channel/UCD8qaJl1dEVQMouPaW1XxVQ).
 - [Realtime APIs Made Easy: Building a Gatsby-GraphQL Stack Using Hasura](https://www.youtube.com/watch?v=Qh-1S4KLo4A) by [Kim Morano](https://twitter.com/kimberrypi).
 - [Building Apps with Realtime GraphQL using Hasura](https://www.youtube.com/watch?v=UTmCPEtxALk) by [Bart Verkoeijen](https://twitter.com/bgever).
