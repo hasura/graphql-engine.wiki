@@ -13,7 +13,7 @@ If you would like to add a link to this Wiki, you can
   - [Chinese](#chinese)
 - [Technical Writer Program Articles](#technical-writer-program-articles)
 - [Tools, Boilerplates & Sample Apps](#tools-boilerplates--sample-apps)
-- [Talks / Videos about Hasura](#talks--videos-about-hasura)
+- [Videos & Podcasts](#talks--videos-about-hasura)
 - [How to Contribute](#how-to-contribute)
 
 # Articles
@@ -125,7 +125,7 @@ built by the community.
 - [Docker Compose Quickstart](https://github.com/sander-io/hasura-jwt-auth/tree/master/quickstart): Simple boilerplate from the Hasura PGJWT scripts with initial schema defined.
 - [Hasura Deployment using Ansible](https://gist.github.com/patrixr/ff6594adf82025354e1dedbd765b3f24): Gist on instant deployment of Hasura to a server using Ansible.
 
-# Talks / Videos about Hasura
+# Videos & Podcasts
 
 Videos and live talks about the Hasura GraphQL Engine.
 
