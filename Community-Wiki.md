@@ -12,7 +12,7 @@ If you would like to add a link to this Wiki, you can
   - [French](#french)
   - [Chinese](#chinese)
 - [Technical Writer Program Articles](#technical-writer-program-articles)
-- [Tools and Boilerplates](#tools-and-boilerplates)
+- [Tools, Boilerplates & Sample Apps](#tools-and-boilerplates)
 - [Talks / Videos about Hasura](#talks--videos-about-hasura)
 - [How to Contribute](#how-to-contribute)
 
