@@ -129,6 +129,7 @@ built by the community.
 # Videos & Podcasts
 
 Videos and live talks about the Hasura GraphQL Engine.
+- [Hasura with Tanmai Gopal](https://www.youtube.com/watch?v=yfKjjenRIrA) by [JavaScript Jabber](https://devchat.tv/js-jabber/).
 - [Analyzing the British Open with Hasura GraphQL](https://www.youtube.com/watch?v=xX3_NthhZWk) by [Baylor Breaks It Down](https://www.youtube.com/user/ScoobyDooobyD00/about).
 - [Postgres GraphQL in minutes!](https://www.youtube.com/watch?v=WB_XkqMzrhE) by [ Christian Martins](https://www.youtube.com/channel/UCD8qaJl1dEVQMouPaW1XxVQ).
 - [3Factor App Series Part 1](https://www.codingblocks.net/podcast/3factor-app-realtime-graphql/), [Part 2](https://www.codingblocks.net/podcast/3factor-app-reliable-eventing/) &[Part 3](https://www.codingblocks.net/podcast/3factor-app-async-serverless/) by [Coding Blocks](https://www.codingblocks.net/).
