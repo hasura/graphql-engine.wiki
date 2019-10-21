@@ -13,7 +13,7 @@ If you would like to add a link to this Wiki, you can
   - [Chinese](#chinese)
 - [Technical Writer Program Articles](#technical-writer-program-articles)
 - [Tools, Boilerplates & Sample Apps](#tools-boilerplates--sample-apps)
-- [Videos & Podcasts](#talks--videos-about-hasura)
+- [Videos & Podcasts](#videos--podcasts)
 - [How to Contribute](#how-to-contribute)
 
 # Articles
