@@ -101,13 +101,14 @@ add to the knowledge base of the Hasura GraphQl Engine.
 - [Getting started with Hasura and Flutter](https://blog.hasura.io/getting-started-with-hasura-and-flutter/) by [Junyu Zhan](https://twitter.com/thezjy1).
 - [A tutorial for using Firebase to add authentication and authorization to a realtime Hasura app](https://blog.hasura.io/authentication-and-authorization-using-hasura-and-firebase/) by [Junyu Zhan](https://twitter.com/thezjy1).
 
-# Tools and Boilerplates 
+# Tools, Boilerplates & Sample Apps 
 
 This is a collection of tools and boilerplates for working with Hasura
 built by the community.
 
 - [nextjs-auth0-hasura](https://github.com/vgrafe/nextjs-auth0-hasura): A boilerplate project for Nextjs + Auth0 + Hasura by [Vincent Grafé](https://github.com/vgrafe).
 - [hasura boilerplate app](https://github.com/kwiss/hasura-boilerplate): A Hasura boilerplate app with koa knex objection passport jwt by [Christophe Dumont](https://twitter.com/christophDumont).
+- [whatsflutter_web](https://github.com/Flutterando/whatsflutter_web): A Whatsapp web clone using Flutter Web and Hasura by [Flutterando] (https://twitter.com/flutterando_).
 - [Hasura Backend Plus](https://github.com/elitan/hasura-backend-plus): Auth & Files (S3-compatible Object Storage) for Hasura built by [Johan Eliasson](https://github.com/elitan).
 - [graphql-to-sql](https://github.com/woss/graphql-to-sql): Turn your Prisma GraphQL models into SQL definitions without Prisma server. Made by [Daniel Maricic](https://github.com/woss).
 - [Hasura Gateway](https://github.com/go4cas/hasura-gateway): A proof-of-concept GraphQL API gateway for Hasura microservices made by [Cas du Plessis](https://github.com/go4cas).
