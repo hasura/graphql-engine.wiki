@@ -130,7 +130,7 @@ built by the community.
 Videos and live talks about the Hasura GraphQL Engine.
 - [Analyzing the British Open with Hasura GraphQL](https://www.youtube.com/watch?v=xX3_NthhZWk) by [Baylor Breaks It Down](https://www.youtube.com/user/ScoobyDooobyD00/about).
 - [Postgres GraphQL in minutes!](https://www.youtube.com/watch?v=WB_XkqMzrhE) by [ Christian Martins](https://www.youtube.com/channel/UCD8qaJl1dEVQMouPaW1XxVQ).
-- [3Factor app series](https://www.codingblocks.net/podcast/3factor-app-realtime-graphql/) - [Part 2](https://www.codingblocks.net/podcast/3factor-app-reliable-eventing/) ,[Part 3](https://www.codingblocks.net/podcast/3factor-app-async-serverless/) by [Coding Blocks](https://www.codingblocks.net/).
+- [3Factor App Series Part 1](https://www.codingblocks.net/podcast/3factor-app-realtime-graphql/), [Part 2](https://www.codingblocks.net/podcast/3factor-app-reliable-eventing/) &[Part 3](https://www.codingblocks.net/podcast/3factor-app-async-serverless/) by [Coding Blocks](https://www.codingblocks.net/).
 - [Realtime APIs Made Easy: Building a Gatsby-GraphQL Stack Using Hasura](https://www.youtube.com/watch?v=Qh-1S4KLo4A) by [Kim Morano](https://twitter.com/kimberrypi).
 - [Building Apps with Realtime GraphQL using Hasura](https://www.youtube.com/watch?v=UTmCPEtxALk) by [Bart Verkoeijen](https://twitter.com/bgever).
 - [Moving Fast Without Breaking Things: TypeScript, GraphQL, and the JAMstack](https://www.youtube.com/watch?v=sJuxycnvL88&feature=youtu.be) by [Tadas Antanavicius](https://twitter.com/tadasayy).
