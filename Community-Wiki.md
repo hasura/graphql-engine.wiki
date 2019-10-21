@@ -109,7 +109,7 @@ built by the community.
 
 - [nextjs-auth0-hasura](https://github.com/vgrafe/nextjs-auth0-hasura): A boilerplate project for Nextjs + Auth0 + Hasura by [Vincent Grafé](https://github.com/vgrafe).
 - [hasura boilerplate app](https://github.com/kwiss/hasura-boilerplate): A Hasura boilerplate app with koa knex objection passport jwt by [Christophe Dumont](https://twitter.com/christophDumont).
-- [rust-hasura](https://github.com/ronanyeah/rust-hasura):This is an example of a Rust server that functions as a remote schema for Hasura. It features login, signup, JWT creation, hashed passwords and typesafe requests to Hasura (including integration of Rust's uuid package) by [Rónán McCabe](https://twitter.com/ronanyeah).
+- [rust-hasura](https://github.com/ronanyeah/rust-hasura): This is an example of a Rust server that functions as a remote schema for Hasura. It features login, signup, JWT creation, hashed passwords and typesafe requests to Hasura (including integration of Rust's uuid package) by [Rónán McCabe](https://twitter.com/ronanyeah).
 - [whatsflutter_web](https://github.com/Flutterando/whatsflutter_web): A Whatsapp web clone using Flutter Web and Hasura by [Flutterando](https://twitter.com/flutterando_).
 - [Hasura Backend Plus](https://github.com/elitan/hasura-backend-plus): Auth & Files (S3-compatible Object Storage) for Hasura built by [Johan Eliasson](https://github.com/elitan).
 - [graphql-to-sql](https://github.com/woss/graphql-to-sql): Turn your Prisma GraphQL models into SQL definitions without Prisma server. Made by [Daniel Maricic](https://github.com/woss).
