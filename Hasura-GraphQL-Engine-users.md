@@ -1,4 +1,6 @@
-If you / your organization are using Hasura GraphQL Engine, please [edit this page](https://github.com/hasura/graphql-engine/wiki/Hasura-GraphQL-Engine-users/_edit) and add a line about your app or org.
+An updated list is available here: https://github.com/hasura/graphql-engine/issues/1883
+
+If you / your organization is using Hasura GraphQL Engine, please respond on the issue above :) You can also tell us about it on [discord](hasura.io/discord)
 
 - [acePSC](https://play.google.com/store/apps/details?id=com.acepsc.app): An Android app for Indian govt. recruitment exam test preparation.
 
