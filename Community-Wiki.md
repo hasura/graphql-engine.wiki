@@ -20,6 +20,7 @@ If you would like to add a link to this Wiki, you can
 
 A list of articles written about the Hasura GraphQL Engine.
 
+- [Why You Should Check Out Hasura’s GraphQL Engine](https://medium.com/swlh/why-you-should-check-out-hasuras-graphql-engine-37953f8ce658) by [Scott Malabarba](https://medium.com/@scott_malabarba)
 - [Hasura for beginners - what is Hasura?](https://blog.nhost.io/hasura-for-beginners-what-is-hasura/) by [Johan Eliasson](https://twitter.com/elitasson)
 - [Instant realtime GraphQL engine on Cloud Foundry (with PostgreSQL and Docker)](https://blogs.sap.com/2019/11/06/instant-realtime-graphql-engine-on-cloud-foundry-with-postgresql-and-docker/?source=social-global-sapdevs-twitter-audienceengagement-developers-sapcloudplatform-spr-2810816230&campaigncode=CRM-XB19-MKT-DGEALL) by [Pierre Dominique](https://twitter.com/pdominique)
 - [Serverless GraphQL with Hasura on AWS ECS over Aurora PostgreSQL](https://medium.com/@joninsky/serverless-graphql-with-hasura-on-aws-ecs-over-aurora-postgresql-6c4e1eb09282) by [Jon Vogel](https://medium.com/@joninsky)
