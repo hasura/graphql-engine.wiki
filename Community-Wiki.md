@@ -10,6 +10,7 @@ If you would like to add a link to this Wiki, you can
   - [Japanese](#japanese)
   - [Russian](#russian)
   - [French](#french)
+  - [Spanish] (#spanish)
   - [Chinese](#chinese)
 - [Technical Writer Program Articles](#technical-writer-program-articles)
 - [Tools, Boilerplates & Sample Apps](#tools-boilerplates--sample-apps)
@@ -89,6 +90,9 @@ English.
   [Contributing](https://github.com/hasura/graphql-engine/blob/master/translations/CONTRIBUTING.french.md), [Security](https://github.com/hasura/graphql-engine/blob/master/translations/SECURITY.french.md),
   [Code of Conduct](https://github.com/hasura/graphql-engine/blob/master/translations/code-of-conduct.french.md)
   by [Yann Irbah](https://github.com/l0ck3).
+
+## Spanish
+- [Crear una API GraphQL — sin codificar nada — con Hasura GraphQL](https://medium.com/@mugan86/crear-una-api-graphql-sin-codificar-nada-con-hasura-graphql-91ce0a84ba20) written by [Anartz Mugika Ledo](https://twitter.com/mugan86).
 
 ## Chinese
 
