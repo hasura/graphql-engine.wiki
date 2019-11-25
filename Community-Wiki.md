@@ -10,7 +10,7 @@ If you would like to add a link to this Wiki, you can
   - [Japanese](#japanese)
   - [Russian](#russian)
   - [French](#french)
-  - [Spanish] (#spanish)
+  - [Spanish](#spanish)
   - [Chinese](#chinese)
 - [Technical Writer Program Articles](#technical-writer-program-articles)
 - [Tools, Boilerplates & Sample Apps](#tools-boilerplates--sample-apps)
