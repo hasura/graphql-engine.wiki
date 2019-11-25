@@ -69,7 +69,7 @@ English.
 
 ## Japanese
 
-- [Hasuraで既存のPostgreSQLから爆速でGraphQL APIサーバーを構築する](https://medium.com/@takeshiamano/%E3%82%B1%E3%83%BC%E3%82%B9%E3%82%B9%E3%82%BF%E3%83%87%E3%82%A3-fortune-500-%E3%83%98%E3%83%AB%E3%82%B9%E3%82%B1%E3%82%A2%E4%BC%81%E6%A5%AD-96cdb8dd85ce) by [Ryo Kawamata](https://twitter.com/KawamataRyo).
+- [Hasuraで既存のPostgreSQLから爆速でGraphQL APIサーバーを構築する](https://qiita.com/ryo2132/items/999f7e6c8958a52d52d6) by [Ryo Kawamata](https://twitter.com/KawamataRyo).
 - [Case Study: A Fortune 500 Healthcare Company](https://medium.com/@takeshiamano/%E3%82%B1%E3%83%BC%E3%82%B9%E3%82%B9%E3%82%BF%E3%83%87%E3%82%A3-fortune-500-%E3%83%98%E3%83%AB%E3%82%B9%E3%82%B1%E3%82%A2%E4%BC%81%E6%A5%AD-96cdb8dd85ce) translated by [Takeshi Amano](https://github.com/moksahero/).
 - [Add Authentication and Authorization to Vue.js Apps with Auth0 and GraphQL](https://blog.hasura.io/add-authentication-and-authorization-to-vue-js-apps-with-auth0-graphql/) translated by [Takeshi Amano](https://github.com/moksahero/).
 - [How to connect your GraphQL API to your VueJS Frontend](https://medium.com/@takeshiamano/graphql-api%E3%82%92vuejs%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%82%A8%E3%83%B3%E3%83%89%E3%81%AB%E6%8E%A5%E7%B6%9A%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95-545e06421a7e) translated by [Takeshi Amano](https://github.com/moksahero/).
