@@ -142,7 +142,6 @@ built by the community.
 # Videos & Podcasts
 
 Videos and live talks about the Hasura GraphQL Engine.
-- [Building a high performance realtime GraphQL API on existing databases ](https://www.youtube.com/watch?v=HOKMJkBYaqQ)
 - [Why GraphQL is Delightful for Developers](https://www.youtube.com/watch?v=gjk5KsrpuUk) by [GraphCollective](https://twitter.com/graphcollective).
 - [Hasura with Tanmai Gopal](https://www.youtube.com/watch?v=yfKjjenRIrA) by [JavaScript Jabber](https://devchat.tv/js-jabber/).
 - [Analyzing the British Open with Hasura GraphQL](https://www.youtube.com/watch?v=xX3_NthhZWk) by [Baylor Breaks It Down](https://www.youtube.com/user/ScoobyDooobyD00/about).
