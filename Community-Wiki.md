@@ -33,7 +33,7 @@ A list of articles written about the Hasura GraphQL Engine.
 - [How I scale Firebase (by migrating to graphQL)? And speed up my development by 10x](https://medium.com/@clapie.florent/how-i-scale-firebase-by-migrating-to-graphql-and-speed-up-my-development-by-10x-200b4a3068a0) by  [Florent CLAPIÉ](https://github.com/florent1933)
 - [GraphQL subscriptions with Apollo Client React Hooks and Hasura](https://medium.com/@cbartling/graphql-subscriptions-with-apollo-client-react-hooks-and-hasura-20f67d98be4c) by  [Christopher Bartling](https://twitter.com/cbartling).
 - [How Hasura saved us $50,000](https://medium.com/cresta-engineering/how-hasura-saved-us-50-000-7cfe8e7909e9) by  [Brandon Paquette](https://twitter.com/brandonmp44).
-- [The history behind nhost.io (From old PHP/MySQL to the worlds most modern web app stack with Hasura and GraphQL.)](https://nhost.io/blog/the-history-behind-nhost-io) by [Johan Eliasson](https://twitter.com/elitasson).
+- [The history behind nhost.io (From old PHP/MySQL to the worlds most modern web app stack with Hasura and GraphQL.)](https://nhost.io/blog/from-old-php-mysql-to-the-worlds-most-modern-web-app-stack-with-hasura-and-graphql) by [Johan Eliasson](https://twitter.com/elitasson).
 - [elm + elm-graphql + Hasura = ❤](https://medium.com/@tibastral/elm-elm-graphql-hasura-47a07276af3a) by [Thibaut Assus](https://twitter.com/tibastral).
 - [Hasura GraphQL - First impressions](https://wetainment.com/articles/hasura-impression/) by [Christoph Benjamin Weber](https://twitter.com/kriswep).
 - [Building a Real-time Game of Thrones Voting App with GraphQL and Chart.js](https://dev.to/malgamves/building-a-real-time-game-of-thrones-voting-app-with-graphql-and-chart-js-37ma) by [Daniel Phiri](https://twitter.com/malgamves).
