@@ -157,7 +157,7 @@ Videos and live talks about the Hasura GraphQL Engine.
 - [Lightweight and blazing fast web applications with Vue JS and the Hasura GraphQL](https://www.youtube.com/watch?v=MxSHwiJV4Ls) by [Marion Schleifer](https://twitter.com/rubydwarf).
 
 # Online Courses
-- [Learn the Newest and EASIEST React Native Stack -  A full-stack mobile app saga with Hasura online database, GraphQL, Apollo, Expo, Auth0, and React Hooks ](https://www.udemy.com/course/how-to-make-a-full-stack-react-native-app-with-easy-backend/) by [Sezgi Ulucam](https://twitter.com/sez/).
+- [Learn the Newest and EASIEST React Native Stack - A full-stack mobile app tutorial with Hasura easy backend, GraphQL, Apollo, Expo, Auth0, and React Hooks](https://www.udemy.com/course/how-to-make-a-full-stack-react-native-app-with-easy-backend/?referralCode=E944B7F521E0A6B88CD2) by [Sezgi Ulucam](https://twitter.com/sez/).
  
 # How to Contribute
 
