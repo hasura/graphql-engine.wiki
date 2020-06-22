@@ -1,5 +1,3 @@
-The content here has been taken from the internal discussion by Brandon at https://github.com/hasura/graphql-engine-internal/issues/314
-
 While benchmarking some tweaks to graphql-engine I noticed some confusing and misleading/inconsistent results which led me down a bit of a rabbit hole. This is a living document that describes what I've learned so far, what is left to try, and what I've tried which didn't seem to have much effect.
 
 There are several interrelated things we'd like:
