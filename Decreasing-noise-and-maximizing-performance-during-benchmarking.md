@@ -1,3 +1,5 @@
+# Decreasing latency noise and maximizing performance during end-to-end benchmarking
+
 While benchmarking some tweaks to graphql-engine I noticed some confusing and misleading/inconsistent results which led me down a bit of a rabbit hole. This is a living document that describes what I've learned so far, what is left to try, and what I've tried which didn't seem to have much effect.
 
 There are several interrelated things we'd like:
