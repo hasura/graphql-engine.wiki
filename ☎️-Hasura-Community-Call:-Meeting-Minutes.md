@@ -1,8 +1,57 @@
+## 27th May 2020 ([recording link](https://www.youtube.com/watch?v=NKUWWu8Zbuk))
+
+*   **Moderator**: Marion
+*   **Note Taker**: Vishwa
+*   **Demos**: Tanmai, Praveen, Tiru, Gavin, Marion, Avi Moondra
+
+### Upcoming `v1.3.beta` release ([recording](https://www.youtube.com/watch?v=NKUWWu8Zbuk&t=90s))
+
+* `v1.3.beta` will be out in a few days
+* Highlights: scheduled triggers, relay, remote joins
+* Relay demo
+* Authz testing
+* We've introduced a bug bounty program
+
+### Scheduled triggers ([recording](https://www.youtube.com/watch?v=NKUWWu8Zbuk&t=748s))
+
+* Cron Triggers: run periodically, configure declaratively (part of metadata)
+* One-off Scheduled Events: Schedule through API calls
+* Demo: scheduled triggers with an e-commerce schema
+
+### Remote joins ([recording](https://www.youtube.com/watch?v=NKUWWu8Zbuk&t=1662s))
+
+* Create relationships across the database and remote schemas
+* Demo: explaining about remote joins
+
+### Hasura without the UI ([recording](https://www.youtube.com/watch?v=NKUWWu8Zbuk&t=2157s))
+
+* Typed SDKs: Intellisense, realtime feedback while writing metadata, QuickType converts different type of data formats
+* Demo: convert metadata to YAML utility function
+
+### HasuraCon update ([recording](https://www.youtube.com/watch?v=NKUWWu8Zbuk&t=2784s))
+
+* 3 workshops
+* Lots of talks
+
+### OSS contributions ([recording](https://www.youtube.com/watch?v=NKUWWu8Zbuk&t=2865s))
+
+* 30 PRs from community on TypeScript issue: woohoo!
+* Server [contributions for Haskell lovers](https://github.com/hasura/graphql-engine/issues?q=is%3Aopen+is%3Aissue+label%3Ac%2Fserver+label%3A%22help+wanted%22)! 
+
+### Using actions for authentication in a game (Avi Moondra) ([recording](https://www.youtube.com/watch?v=NKUWWu8Zbuk&t=2990s))
+
+* Demo: [Fish Bowl game](https://github.com/avimoondra/fishbowl) 
+* Authentication requirements and how actions help to solve them
+* Using GraphQL subscriptions for game configurations
+
+***
+
+
 ## 29th April 2020 ([recording link](https://www.youtube.com/watch?v=uRhgnab-uH4))
 
 *   **Moderator**: Marion
 *   **Note Taker**: Vishwa
-*   **Demos:** Tanmai, Rishi, KP, Tiru, Aleksandra, Gavin, Sean
+*   **Demos**: Tanmai, Rishi, KP, Tiru, Aleksandra, Gavin, Sean
 
 ### Hasura Con'20 announcement ([recording](https://www.youtube.com/watch?v=uRhgnab-uH4))
 
@@ -74,8 +123,3 @@
 * AuthGuardian can identify where to place the role in the JWT
 
 Thank you so much for joining - see you next time! 👋
-
-
-
-
-
