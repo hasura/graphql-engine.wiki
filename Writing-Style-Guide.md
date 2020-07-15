@@ -21,7 +21,7 @@
     - E.g. “However, at the same time, it’s a very powerful language” --> “At the same time, it’s a powerful language”
   - Convert passive phrasing to active
     - E.g. “It was designed to have beginner-friendly syntax, so it’s easy and fun to use” --> “Beginner-friendly syntax makes it easy and fun to use”
-  - Paste your article into [Grammarly](https://www.grammarly.com/) to:
+  - Paste your article into [Grammarly](https://www.grammarly.com/) or [Hemingway App](http://www.hemingwayapp.com/) to:
     - Check for spelling, grammar, and punctuation errors
     - Consider style suggestions
   - Place commas where there are pauses in speech
