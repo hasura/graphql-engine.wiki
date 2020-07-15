@@ -46,6 +46,8 @@
 
 ## Tools
 
+* [Hemingway App](http://www.hemingwayapp.com)
+* [Grammarly](https://www.grammarly.com)
 * [Awesome Devrel Tools](https://github.com/devrelcollective/awesome-devrel)
 
 ## Other Lists
