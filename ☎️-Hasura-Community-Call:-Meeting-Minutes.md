@@ -1,3 +1,54 @@
+## 23rd July 2020 ([recording link](https://www.youtube.com/watch?v=nNhWUh4Woew&feature=youtu.be))
+
+*   **Moderator**: Marion
+*   **Note Taker**: Vishwa
+*   **Demos**: Phil, Aleksandra, Gavin, Marion, Vilva Athiban
+
+### Automatic query caching ([recording](https://www.youtube.com/watch?v=nNhWUh4Woew&t=135s))
+
+* Hasura GraphQL Engine already does data caching in the form of query plans
+* Now it's possible to add the @cached & @cached(ttl: {seconds}) directive in the UI 
+* Examples of cached data: public data with no session variables (latest variables), role based data (published articles)
+* Coming soon: restricted data (simple session data and arbitrary session variables)
+
+### Distributed tracing ([recording](https://www.youtube.com/watch?v=nNhWUh4Woew&t=596s))
+
+* Debugging tool for distributed systems made available in Hasura Cloud
+* Traces collected in APM tools: remote schemas, remote joins, actions, mutations, auth services, scheduled triggers etc.
+* Basic tracing will be made available in Hasura Cloud
+* Distributed tracing with APM integrations will be rolled out gradually
+
+### Large datasets on the Hasura console ([recording](https://www.youtube.com/watch?v=nNhWUh4Woew&t=1776s))
+
+* Tracking tables & relationship on the Hasura console is now much faster
+* Problem: huge catalog of queries that was slow for large schemas - this affected the performance
+* Solution: splitting this information into two queries
+* Result: 5x improvement
+
+### Metadata SDK release ([recording](https://www.youtube.com/watch?v=nNhWUh4Woew&t=2075s))
+
+* Automated type-checking and auto-complete in metadata YAML & JSON files
+* Included documentation
+
+### Event update ([recording](https://www.youtube.com/watch?v=nNhWUh4Woew&t=2384s))
+
+* We'll have a webinar "GraphQL in Production with Hasura" on the 13th of August at 11am PST
+* Register [here](https://hasura.io/events/webinar/graphql-in-production-with-hasura/)
+
+### OSS contributions ([recording](https://www.youtube.com/watch?v=nNhWUh4Woew&t=2421s))
+
+* [OSS digest July 2020](https://dev.to/hasurahq/oss-hasura-july-digest-i5m)
+
+### Redefine your queries on the client with [hql-tag](https://github.com/product-ride/hql-tag) (Vilva Athiban) ([recording](https://www.youtube.com/watch?v=nNhWUh4Woew&t=2567s))
+
+* [hql-tag](https://github.com/product-ride/hql-tag) is a Hasura specific wrapper over GraphQL tag
+* Takes the AST from the GraphQL tag and customise queries based on our preferences without relying on the backend
+* Makes the queries more readable and elegant
+
+Register for the next community call [here](https://us02web.zoom.us/meeting/register/tZAucuCvrTIrE9KdAkViZ7gHk7j58IOaJa0a).
+
+***
+
 ## 27th May 2020 ([recording link](https://www.youtube.com/watch?v=NKUWWu8Zbuk))
 
 *   **Moderator**: Marion
