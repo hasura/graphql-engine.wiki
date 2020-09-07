@@ -1,3 +1,89 @@
+## 27th August 2020 ([recording link](https://www.youtube.com/watch?v=tFtgy4mQ68o))
+
+*   **Moderators**: Marion, Vishwa
+*   **Note Taker**: Meera
+*   **Demos**: Rishi, Auke, Allison, Gavin, Ryan Berckmans
+
+### Hasura Updates ([recording](https://www.youtube.com/watch?v=tFtgy4mQ68o))
+
+* Authorization on Metadata 
+* Different kinds of admin (modify all of metadata, certain parts of metadata)
+* Login to Hasura as collaborator
+* Access only specific sources, tables and modify metadata for them
+* Usecases - Team CMS, Data platform 
+* Github Integration
+* Git push to deploy migrations and metadata
+* Datadog exporter
+* Metrics
+* Traces
+* Securelink 
+* An agent that you can run to expose your private database to Hasura Cloud directly 
+
+### Production-ready offline-first ([recording](https://www.youtube.com/watch?v=tFtgy4mQ68o))
+
+* Learn course is now available
+* Offline first -> User facing features don’t worry about connectivity
+* Architecture
+* Offline Databases
+* Sync process keeps offline DB and Cloud DB in sync
+* RxDB - NoSQL, reactive, offline database
+* RxDB has a native GraphQL replication mechanism
+* Schema 
+* Authorization 
+* RxDB config
+* Querybuilders
+* RxDB document -> Querybuilder -> GraphQL Query
+* Hasura subscriptions + RxDB pull only when necessary
+
+### PDV Refactor ([recording](https://www.youtube.com/watch?v=tFtgy4mQ68o))
+
+* Refactor of the GraphQL Engine
+* 255 files changed, 15126 lines changed
+* Parse, don’t validate!
+* GraphQL query string -> String parsing phase -> validation phase -> resolution phase -> execution phase -> Postgresql
+* After PDV refactor: One step for validation + resolution.
+* Unify schema generation and query parsing code paths (avoid bugs when introducing new schema)
+* Automatically get GraphQL schema
+* Haskell: Functional, strongly typed
+* Compiler helps write and parse queries well
+* Parser objects generated. Parser combinator libraries are used
+* PDV Status - Testing ongoing. Query latency- performance as a side-effect. Release coming very soon.
+* OSS contributions and testing upcoming beta releases welcome!
+
+
+### Easier JWTs ([recording](https://www.youtube.com/watch?v=tFtgy4mQ68o))
+
+* HASURA_GRAPHQL_JWT_SECRET
+* Flexibility in token formats
+* New JWT secret config option. Claims_map
+* Mapping existing claims from Azure AD
+
+### GraphQL Transactions & CI/CD ([recording](https://www.youtube.com/watch?v=tFtgy4mQ68o))
+
+* GraphQL Tx over Websockets spec
+* New way to perform complex, multi-step data transactions
+* Init, Execute (queries/mutations), commit (socket closed) or abort
+* Github Actions CI/CD 
+* Configure project path and other parameters
+
+### Community Updates by Marion ([recording](https://www.youtube.com/watch?v=tFtgy4mQ68o))
+
+* Data federations Webinar
+* Enterprise GraphQL Conference (21 and 22 October)
+
+
+### Community Demo (Ryan Berckmans) ([recording](https://www.youtube.com/watch?v=tFtgy4mQ68o))
+
+* Architecturing an unified global data view over 6 PG instances, for a legacy oil and gas company’s system
+* Toolchain that supports rapid evolution of the system
+* Uses Hasura in Kubernetes
+* Postgres foreign tables + Materialized views + Hasura
+* This architecture enabled easy change management and works out of the box
+
+Register for the next community call [here](https://hasura.io/community/community-call/).
+
+***
+
 ## 23rd July 2020 ([recording link](https://www.youtube.com/watch?v=nNhWUh4Woew&feature=youtu.be))
 
 *   **Moderator**: Marion
