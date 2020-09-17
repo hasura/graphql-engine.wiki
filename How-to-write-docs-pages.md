@@ -149,9 +149,20 @@ Add an admonition as follows:
 
 *Note*: Make sure to place the note / admonition in a place where the user will see it at the appropriate time.
 
-### GraphiQL
+### Code blocks
+
+While adding code blocks ensure the right language type is set. Sometimes adding placeholders breaks the language's
+syntax in which case you'll have to set the language type to `none` to avoid warnings during builds.
+
+### GraphQL request examples
 
 Our docs have a GraphiQL extension that allows displaying GraphQL requests in the GraphiQL UI.
+
+- Use a tab width of 2 for nesting the requests and responses for optimal use 
+of the space and maintaining consistency.
+- Nest query arguments for logical readability. Unfortunately GraphiQL prettify does not do a good job of doing this 
+by default.
+- Ensure that the order of fields in the responses is the same as in the requests for better readability.
 
 Use it as follows:
 
@@ -175,17 +186,3 @@ Use it as follows:
       }
     }
 ```
-
-### Code blocks
-
-While adding code blocks ensure the right language type is set. Sometimes adding placeholders breaks the language's
-syntax in which case you'll have to set the language type to `none` to avoid warnings during builds.
-
-### GraphQL request examples
-
-While adding GraphQL request examples:
-- Use a tab width of 2 for nesting the requests and responses for optimal use 
-of the space and maintaining consistency.
-- Nest query arguments for logical readability. Unfortunately GraphiQL prettify does not do a good job of doing this 
-by default.
-- Ensure that the order of fields in the responses is the same as in the requests for better readability.
