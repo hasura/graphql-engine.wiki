@@ -67,7 +67,9 @@ In the section, give a short overview of what the page is about.
 
 ### Headings
 
-The nesting of headings is as follows:
+- Ensure heading underlines are the same length as the headings. Short underlines will throw warnings during builds.
+- Use bold in headings in place of string literals for aesthetics (i.e. ** in place of ``).
+- The nesting of headings is as follows:
 
 ```
 Main page title
@@ -114,7 +116,7 @@ An example:
 
 Before adding images to docs, first compress them via some tool to ensure users don't have to unnecessarily download more data than needed. You can use [www.tinypng.com](www.tinypng.com) ([`tinypng-cli`](https://www.npmjs.com/package/tinypng-cli)) for this. Sometimes you can compress images by over 75% without losing any visible quality.
 
-Add images using the `thumbnail` directive.
+Add images using the `thumbnail` directive to allow click-to-zoom.
 
 An example:
 
@@ -176,3 +178,16 @@ Use it as follows:
     }
 ```
 
+### Code blocks
+
+While adding code blocks ensure the right language type is set. Sometimes adding placeholders breaks the language's
+syntax in which case you'll have to set the language type to `none` to avoid warnings during builds.
+
+### GraphQL request examples
+
+While adding GraphQL request examples:
+- Use a tab width of 2 for nesting the requests and responses for optimal use 
+of the space and maintaining consistency.
+- Nest query arguments for logical readability. Unfortunately GraphiQL prettify does not do a good job of doing this 
+by default.
+- Ensure that the order of fields in the responses is the same as in the requests for better readability.
