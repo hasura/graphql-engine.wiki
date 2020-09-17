@@ -1,5 +1,3 @@
-# How to write docs pages
-
 ## Purpose
 
 This page explains how to write docs pages so that we have a consistent structure across our whole documentation.
