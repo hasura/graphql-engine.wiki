@@ -1,0 +1,1 @@
+Collection of JAMstack resources curated by the Hasura Community.
