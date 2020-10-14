@@ -127,7 +127,12 @@ An example:
 
 ### Images
 
-Before adding images to docs, first compress them via some tool to ensure users don't have to unnecessarily download more data than needed. You can use [www.tinypng.com](www.tinypng.com) ([`tinypng-cli`](https://www.npmjs.com/package/tinypng-cli)) for this. Sometimes you can compress images by over 75% without losing any visible quality.
+Before adding images to docs, first compress them via some tool to ensure users don't have to unnecessarily download more data than needed. There are several options how to compress images:
+
+- You can use [www.tinypng.com](www.tinypng.com) ([`tinypng-cli`](https://www.npmjs.com/package/tinypng-cli)).
+- You can use a script [like this](https://github.com/toy/image_optim). Note: You need to have Ruby installed to use this script.
+
+Sometimes you can compress images by over 75% without losing any visible quality.
 
 Add images using the `thumbnail` directive to allow click-to-zoom.
 
