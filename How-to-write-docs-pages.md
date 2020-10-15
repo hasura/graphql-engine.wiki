@@ -147,6 +147,12 @@ An example:
 - Add an `:alt:` tag for all images
 - To adjust the image size, use the `:width:` tag
 
+#### Style elements for emphasizing
+
+If you have screenshots in your docs page and you want to emphasize something, please use this color code: `#ec1c74`.
+
+Generally, if you want to show selecting something, use borders. If you want to show clicking on a button, use arrows. 
+
 ### Notes / Admonitions
 
 A note can be added in order to draw attention to something like limitations, or to link to external reference documentation. It has the title "Notes".
