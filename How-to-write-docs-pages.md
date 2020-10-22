@@ -212,3 +212,7 @@ Use it as follows:
       }
     }
 ```
+
+### Run docs build
+
+Run the docs build in the end again with `make livehtml` and make sure there are no warnings because of duplicate labels etc.
