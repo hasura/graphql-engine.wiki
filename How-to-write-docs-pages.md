@@ -2,6 +2,86 @@
 
 This page explains how to write docs pages so that we have a consistent structure across our whole documentation.
 
+## Conceptual thoughts
+
+Before you start writing, it's important to get a comprehensive understanding of the problem at hand, the audience, as well as the structure.
+
+### Understand the issue
+
+It's crucial that you understand the problem at hand. If there's a Github issue for it, read through it carefully. Look at examples if they are provided. And ask questions if you're not clear on why this is an issue.
+
+Questions:
+
+- Why is there a change necessary?
+- What are users currently struggling with?
+
+### Think about the audience
+
+It's important to understand the audience of the new docs piece. Try to understand what they're trying to achieve and why they might currently run into issues. 
+
+Try to assess what percentage of users are in need of this change. This will help you identify the exact structure and content to add.
+
+Questions:
+
+- Who will read the new page / the addition?
+- What are they trying to achieve?
+
+### Research
+
+Do some research on what the solution could look like. Sometimes a solution is provided in the issue. Keep in mind that this solution might be outdated, so you should do the research in any case.
+
+Sometimes, the issue at hand is specific to technologies used by Hasura, such as Postgres. In this case, you'll find answers very easily by googling the problem. If the issue is Hasura specific, you might find the solution on other technical content, such as YouTube videos or blogposts.
+
+Questions:
+
+- How can I solve the problem at hand?
+- What could the solution look like?
+
+### Consult engineers
+
+If you can't find the solution to the problem in your research, consult one of the Hasura engineers, they'll be happy to help you out. Also, if you think you have a solution, but are not entirely sure about it, it's good to consult an engineer to confirm. 
+
+- Who can help me solve the problem?
+- Who can confirm my planned solution?
+
+### Develop solution
+
+Once you have all the necessary information and gathered the actual content, you can start developing your solution.
+
+The first thing to be considered is the weight of the addition. The assessment of the audience will give you an idea how important the new addition is and will help you decide what form the addition should be.
+
+Questions:
+
+- Should this be a new page?
+- Should this be an addition to an existing page?
+- Should this be a note in an existing section on an existing page?
+
+The next thing you should ask yourself what form the content should have. 
+
+Questions:
+
+- Does this go into reference documentation?
+- Is this a guide where users can follow along?
+
+### Examples
+
+#### Reference
+
+Reference documentation is meant to provide information on the functionalities of Hasura. In includes the following:
+
+- Description of features with corresponding examples
+- Information on how Hasura works underneath
+
+An example of a reference page can be found [here](https://hasura.io/docs/1.0/graphql/core/schema/tables.html).
+
+#### Guide
+
+A guide is a page where a workflow is described. The user can follow a set of instructions to learn how something works. A guide might consist of several features.
+
+Guides usually include a number of steps to achieve a certain goal, with subtitles `Step 1: Do a`, `Step 2: Do b`.
+
+An example of a guide can be found [here](https://hasura.io/docs/1.0/graphql/core/migrations/migrations-setup.html).
+
 ## Docs page structure
 
 ### Meta information
