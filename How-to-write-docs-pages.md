@@ -86,7 +86,7 @@ Once you think you have a solid spec, talk to an engineer to get this signed off
 
 ### Step 6: Develop solution
 
-Once you have your spec ready and signed off, you can start developing your solution
+Once you have your spec ready and signed off, you can start developing your solution as explained below.
 
 ## Docs page structure
 
