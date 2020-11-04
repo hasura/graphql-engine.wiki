@@ -6,7 +6,7 @@ This page explains how to write docs pages so that we have a consistent structur
 
 Before you start writing, it's important to get a comprehensive understanding of the problem at hand, the audience, as well as the structure.
 
-### Understand the issue
+### Step 1: Understand the issue
 
 It's crucial that you understand the problem at hand. If there's a Github issue for it, read through it carefully. Look at examples if they are provided. And ask questions if you're not clear on why this is an issue.
 
@@ -15,7 +15,7 @@ Questions:
 - Why is there a change necessary?
 - What are users currently struggling with?
 
-### Think about the audience
+### Step 2: Think about the audience
 
 It's important to understand the audience of the new docs piece. Try to understand what they're trying to achieve and why they might currently run into issues. 
 
@@ -26,7 +26,7 @@ Questions:
 - Who will read the new page / the addition?
 - What are they trying to achieve?
 
-### Research
+### Step 3: Research
 
 Do some research on what the solution could look like. Sometimes a solution is provided in the issue. Keep in mind that this solution might be outdated, so you should do the research in any case.
 
@@ -42,7 +42,7 @@ If you can't find the solution to the problem in your research, consult one of t
 - Who can help me solve the problem?
 - Who can confirm my planned solution?
 
-### Design a spec
+### Step 4: Design a spec
 
 Once you have all the necessary information and gathered the actual content, you can start developing a spec. 
 
@@ -80,11 +80,11 @@ Guides usually include a number of steps to achieve a certain goal, with subtitl
 
 An example of a guide can be found [here](https://hasura.io/docs/1.0/graphql/core/migrations/migrations-setup.html).
 
-### Talk to an engineer
+### Step 5: Talk to an engineer
 
 Once you think you have a solid spec, talk to an engineer to get this signed off. They might have valuable input as they're very close to the product.
 
-### Develop solution
+### Step 6: Develop solution
 
 Once you have your spec ready and signed off, you can start developing your solution
 
