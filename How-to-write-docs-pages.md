@@ -37,16 +37,14 @@ Questions:
 - How can I solve the problem at hand?
 - What could the solution look like?
 
-### Consult engineers
-
-If you can't find the solution to the problem in your research, consult one of the Hasura engineers, they'll be happy to help you out. Also, if you think you have a solution, but are not entirely sure about it, it's good to consult an engineer to confirm. 
+If you can't find the solution to the problem in your research, consult one of the Hasura engineers, they'll be happy to help you out. 
 
 - Who can help me solve the problem?
 - Who can confirm my planned solution?
 
-### Develop solution
+### Design a spec
 
-Once you have all the necessary information and gathered the actual content, you can start developing your solution.
+Once you have all the necessary information and gathered the actual content, you can start developing a spec. 
 
 The first thing to be considered is the weight of the addition. The assessment of the audience will give you an idea how important the new addition is and will help you decide what form the addition should be.
 
@@ -63,9 +61,9 @@ Questions:
 - Does this go into reference documentation?
 - Is this a guide where users can follow along?
 
-### Examples
+#### Examples
 
-#### Reference
+##### Reference
 
 Reference documentation is meant to provide information on the functionalities of Hasura. In includes the following:
 
@@ -74,13 +72,21 @@ Reference documentation is meant to provide information on the functionalities o
 
 An example of a reference page can be found [here](https://hasura.io/docs/1.0/graphql/core/schema/tables.html).
 
-#### Guide
+##### Guide
 
 A guide is a page where a workflow is described. The user can follow a set of instructions to learn how something works. A guide might consist of several features.
 
 Guides usually include a number of steps to achieve a certain goal, with subtitles `Step 1: Do a`, `Step 2: Do b`.
 
 An example of a guide can be found [here](https://hasura.io/docs/1.0/graphql/core/migrations/migrations-setup.html).
+
+### Talk to an engineer
+
+Once you think you have a solid spec, talk to an engineer to get this signed off. They might have valuable input as they're very close to the product.
+
+### Develop solution
+
+Once you have your spec ready and signed off, you can start developing your solution
 
 ## Docs page structure
 
