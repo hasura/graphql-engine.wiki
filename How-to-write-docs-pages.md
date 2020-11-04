@@ -39,9 +39,6 @@ Questions:
 
 If you can't find the solution to the problem in your research, consult one of the Hasura engineers, they'll be happy to help you out. 
 
-- Who can help me solve the problem?
-- Who can confirm my planned solution?
-
 ### Step 4: Design a spec
 
 Once you have all the necessary information and gathered the actual content, you can start developing a spec. 
