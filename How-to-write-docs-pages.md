@@ -299,3 +299,56 @@ Use it as follows:
 ### Run docs build
 
 Run the docs build in the end again with `make livehtml` and make sure there are no warnings because of duplicate labels etc.
+
+## How to review docs
+
+This should help for team members and others to understand what to look out for when reviewing docs.
+
+### Step 1: Content / target audience
+
+It's very important to take the user's perspective when reviewing docs PRs. 
+
+As yourself the following questions:
+
+- Who is the typical user that will write this docs page?
+- What do they struggle with?
+- Does this docs page solve their problems?
+
+Check if the content addresses these issues. If you have doubts, write a comment on the PR or discuss on the #docs-and-learn channel on Slack.
+
+**Try out the instructions**. We only know that something works if we've tried it out. We need to make sure that the content is complete and that there's we didn't forget to explain something that we presume as common knowledge.
+
+### Step 2: Flow
+
+Make sure the flow is natural and that the user can go through the instructions without hitting bumps. 
+
+Ask yourself the following questions:
+
+- Is the reading flow smooth?
+- Can I execute the instructions in the same order as how they are written?
+- Are there any hick-ups while reading or trying things out?
+
+### Step 3: Structure
+
+We need to make sure that the structure makes sense. This needs to be checked on two dimensions: the page itself and across docs.
+
+Ask yourself the following questions:
+
+- Does the new docs page's structure make sense in itself?
+- Is the new docs page's structure consistent with the rest of the docs?
+
+Compare & contrast with other similar docs pages to make sure the structure is consistent.
+
+### Step 4: Language
+
+Last but not least, we need to check the language. First of all, the grammar must be correct. And second, we need to make sure the language is consistent with the rest of the docs. This involves:
+
+- Using the same terms for concepts across all of docs
+- Keep the tone & formality consistent across all docs
+
+Ask yourself the following questions:
+
+- Are there any typos?
+- Are there grammar mistakes?
+- Is the language & tone appropriate?
+- Is the language consistent with the rest of the docs?
