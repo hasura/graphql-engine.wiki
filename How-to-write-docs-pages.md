@@ -43,13 +43,13 @@ If you can't find the solution to the problem in your research, consult one of t
 
 Once you have all the necessary information and gathered the actual content, you can start developing a spec. 
 
-The first thing to be considered is the weight of the addition. The assessment of the audience will give you an idea how important the new addition is and will help you decide what form the addition should be.
+The first thing to be considered is the weight of the addition. The assessment of the audience will give you an idea how important the new addition is and will help you decide what form the addition should be. It should be considered how will users find this content when they need it, both via navigation and search.
 
 Questions:
 
 - Should this be a new page?
 - Should this be an addition to an existing page?
-- Should this be a note in an existing section on an existing page?
+- Should this be a note in an existing section on an existing page? 
 
 The next thing you should ask yourself what form the content should have. 
 
