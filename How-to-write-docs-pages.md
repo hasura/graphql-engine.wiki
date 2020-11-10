@@ -308,9 +308,9 @@ This should help for team members and others to understand what to look out for 
 
 It's very important to take the user's perspective when reviewing docs PRs. 
 
-As yourself the following questions:
+Ask yourself the following questions:
 
-- Who is the typical user that will write this docs page?
+- Who is the typical user that will read this docs page?
 - What do they struggle with?
 - Does this docs page solve their problems?
 
