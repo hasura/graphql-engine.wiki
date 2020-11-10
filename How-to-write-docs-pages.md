@@ -313,6 +313,7 @@ Ask yourself the following questions:
 - Who is the typical user that will read this docs page?
 - What do they struggle with?
 - Does this docs page solve their problems?
+- Will the user be able to discover this content via navigation / search?
 
 Check if the content addresses these issues. If you have doubts, write a comment on the PR or discuss on the #docs-and-learn channel on Slack.
 
