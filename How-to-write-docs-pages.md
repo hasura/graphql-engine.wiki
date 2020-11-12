@@ -30,7 +30,7 @@ Questions:
 
 Do some research on what the solution could look like. Sometimes a solution is provided in the issue. Keep in mind that this solution might be outdated, so you should do the research in any case.
 
-Sometimes, the issue at hand is specific to technologies used by Hasura, such as Postgres. In this case, you'll find answers very easily by googling the problem. If the issue is Hasura specific, you might find the solution on other technical content, such as YouTube videos or blogposts.
+Sometimes, the issue at hand is specific to technologies used by Hasura, such as Postgres. In this case, you'll find answers very easily by googling the problem. If the issue is Hasura specific, you might find the solution on other technical content, such as YouTube videos or blog posts.
 
 Questions:
 
@@ -43,7 +43,7 @@ If you can't find the solution to the problem in your research, consult one of t
 
 Once you have all the necessary information and gathered the actual content, you can start developing a spec. 
 
-The first thing to be considered is the weight of the addition. The assessment of the audience will give you an idea how important the new addition is and will help you decide what form the addition should be. It should be considered how will users find this content when they need it, both via navigation and search.
+The first thing to be considered is the weight of the addition. The assessment of the audience will give you an idea of how important the new addition is and will help you decide what form the addition should be. It should be considered how will users find this content when they need it, both via navigation and search.
 
 Questions:
 
@@ -113,7 +113,7 @@ An example:
 
 ### Page title
 
-Add a main title for each docs page.
+Add the main title for each docs page.
 
 An example:
 
@@ -124,7 +124,7 @@ Data validations
 
 ### Table of contents
 
-Ensure every new added page has a "Table of contents" section with the appropriate depth.
+Ensure every newly added page has a "Table of contents" section with the appropriate depth.
 
 ```
 .. contents:: Table of contents
@@ -147,22 +147,17 @@ In the section, give a short overview of what the page is about.
 ## General guidelines
 
 ### Content
-- Add appropriate cross-links in content to assist users. i.e. if you refer to some functionality that is documented in 
-some other docs page, add a link to that page. e.g. if you have a statement like "create a relationship between tables
+- Add appropriate cross-links in content to assist users. i.e. if you refer to some functionality that is documented in some other docs page, add a link to that page. e.g. if you have a statement like "create a relationship between tables
 X and Y ...", make "create a relationship" a link to the `Create relationships` page.
 - Try to make each section within a page self-sufficient. i.e. avoid structuring all pages as step-by-step guides
 unless it really is the intent. This ensures that we can refer to sections externally (from other docs pages, console, 
-etc.) and expect that the user will be able to follow the section without being lost on context that was set in earlier 
-sections of the page. Adding statements such as "As we have described in the above section ..." might help to set up 
-the needed context.
+etc.) and expect that the user will be able to follow the section without being lost on the context that was set in earlier sections of the page. Adding statements such as "As we have described in the above section ..." might help to set up the needed context.
 
 ### Header section
 
-- Page titles should be self sufficient. Users might not have the context of the hierarchy of the page in the 
-docs tree. A user can land on a page via search as well. e.g. Say you are adding a new deployment guide for AWS under 
+- Page titles should be self-sufficient. Users might not have the context of the hierarchy of the page in the docs tree. A user can land on a page via search as well. e.g. Say you are adding a new deployment guide for AWS under 
 `Guides -> Deployment -> AWS`. The title of this page should not be just `AWS` but instead `AWS deployment guide for 
-Hasura GraphQL engine`. It's ok to alias it to just `AWS` in the sidebar as there the user has the context of the 
-page hierarchy.
+Hasura GraphQL engine`. It's ok to alias it to just `AWS` in the sidebar as there the user has the context of the page hierarchy.
 - Ensure heading underlines are the same length as the headings. Short underlines will throw warnings during builds.
 - Use bold in headings in place of string literals for aesthetics (i.e. ** in place of ``).
 - The nesting of headings is as follows:
@@ -210,7 +205,18 @@ An example:
 
 ### Images
 
-Before adding images to docs, first compress them via some tool to ensure users don't have to unnecessarily download more data than needed. There are several options how to compress images:
+#### Step 1:
+
+You have the understand the whole overview(the tone, the aim, the audience, the approach) of the docs, so you can come up with an image that properly references the context of the docs.
+
+For example: 
+1. If you need to add an image to a part in the <a href="https://hasura.io/docs/1.0/graphql/core/getting-started/index.html">getting started guide</a>, make sure it's a full image instead of a cropped image. A full image is better so as to make it easier for beginners to get through.
+2. If you need to add an image in any of the <a href="https://hasura.io/docs/1.0/graphql/core/deployment/deployment-guides/index.html">deployment guides</a>, you have to highlight little details that are very crucial to what you are aiming for.
+3. If the image is too big and you can't take a proper screenshot or you can't reduce it(so it won't be too tiny). You can just get a screenshot of the most important details on it.
+
+#### Step 2: 
+
+Before adding images to docs, first, compress them via some tool to ensure users don't have to unnecessarily download more data than needed. There are several options on how to compress images:
 
 - You can use a website like [www.tinypng.com](www.tinypng.com) ([`tinypng-cli`](https://www.npmjs.com/package/tinypng-cli)).
 - You can use a script [like this](https://github.com/toy/image_optim). Note: You need to have Ruby installed to use this script.
@@ -232,13 +238,13 @@ An example:
 
 #### Style elements for emphasizing
 
-If you have screenshots in your docs page and you want to emphasize something, please use this color code: `#ec1c74`.
+If you have screenshots in your docs page and you want to emphasize something, please use this colour code: `#ec1c74`.
 
 Generally, if you want to show selecting something, use borders. If you want to show clicking on a button, use arrows. 
 
 ### Notes / Admonitions
 
-A note can be added in order to draw attention to something like limitations, or to link to external reference documentation. It has the title "Notes".
+A note can be added in order to draw attention to something like limitations or to link to external reference documentation. It has the title "Notes".
 
 An example:
 
@@ -252,11 +258,11 @@ An admonition is the same as a note, but its title can be defined.
 Add an admonition as follows:
 
 ```
-.. admonition:: Supported from
-  Scheduled triggers are supported from `v.1.3.0` and above.
+.. admonition:: Supported by
+  Scheduled triggers are supported by `v.1.3.0` and above.
 ```
 
-*Note*: Make sure to place the note / admonition in a place where the user will see it at the appropriate time.
+*Note*: Make sure to place the note/admonition in a place where the user will see it at the appropriate time.
 
 ### Code blocks
 
@@ -267,9 +273,9 @@ syntax in which case you'll have to set the language type to `none` to avoid war
 
 Our docs have a GraphiQL extension that allows displaying GraphQL requests in the GraphiQL UI.
 
-- Use a tab width of 2 for nesting the requests and responses for optimal use 
+- Use a tab-width of 2 for nesting the requests and responses for optimal use 
 of the space and maintaining consistency.
-- Nest query arguments for logical readability. Unfortunately GraphiQL prettify does not do a good job of doing this 
+- Nest query arguments for logical readability. Unfortunately, GraphiQL prettify does not do a good job of doing this 
 by default.
 - Ensure that the order of fields in the responses is the same as in the requests for better readability.
 
@@ -302,7 +308,7 @@ Run the docs build in the end again with `make livehtml` and make sure there are
 
 ## How to review docs
 
-This should help for team members and others to understand what to look out for when reviewing docs.
+This should help team members and others to understand what to look out for when reviewing docs.
 
 ### Step 1: Content / target audience
 
@@ -313,7 +319,7 @@ Ask yourself the following questions:
 - Who is the typical user that will read this docs page?
 - What do they struggle with?
 - Does this docs page solve their problems?
-- Will the user be able to discover this content via navigation / search?
+- Will the user be able to discover this content via navigation/search?
 
 Check if the content addresses these issues. If you have doubts, write a comment on the PR or discuss on the #docs-and-learn channel on Slack.
 
@@ -326,7 +332,7 @@ Make sure the flow is natural and that the user can go through the instructions 
 Ask yourself the following questions:
 
 - Is the reading flow smooth?
-- Can I execute the instructions in the same order as how they are written?
+- Can I execute the instructions in the same order as to how they are written?
 - Are there any hick-ups while reading or trying things out?
 
 ### Step 3: Structure
@@ -344,7 +350,7 @@ Compare & contrast with other similar docs pages to make sure the structure is c
 
 Last but not least, we need to check the language. First of all, the grammar must be correct. And second, we need to make sure the language is consistent with the rest of the docs. This involves:
 
-- Using the same terms for concepts across all of docs
+- Using the same terms for concepts across all of the docs
 - Keep the tone & formality consistent across all docs
 
 Ask yourself the following questions:
