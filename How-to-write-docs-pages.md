@@ -205,17 +205,6 @@ An example:
 
 ### Images
 
-#### Step 1:
-
-You have the understand the whole overview(the tone, the aim, the audience, the approach) of the docs, so you can come up with an image that properly references the context of the docs.
-
-For example: 
-1. If you need to add an image to a part in the <a href="https://hasura.io/docs/1.0/graphql/core/getting-started/index.html">getting started guide</a>, make sure it's a full image instead of a cropped image. A full image is better so as to make it easier for beginners to get through.
-2. If you need to add an image in any of the <a href="https://hasura.io/docs/1.0/graphql/core/deployment/deployment-guides/index.html">deployment guides</a>, you have to highlight little details that are very crucial to what you are aiming for.
-3. If the image is too big and you can't take a proper screenshot or you can't reduce it(so it won't be too tiny). You can just get a screenshot of the most important details on it.
-
-#### Step 2: 
-
 Before adding images to docs, first, compress them via some tool to ensure users don't have to unnecessarily download more data than needed. There are several options on how to compress images:
 
 - You can use a website like [www.tinypng.com](www.tinypng.com) ([`tinypng-cli`](https://www.npmjs.com/package/tinypng-cli)).
