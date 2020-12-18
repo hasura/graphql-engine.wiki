@@ -1,3 +1,64 @@
+## 29 October 2020 ([recording link](https://youtu.be/i4tEGNFkgiY))
+
+*   **Moderators**: Vishwa
+*   **Note Taker**: Shraddha Agrawal
+*   **Demos**: , Auke, Allison, Gavin, Ryan Berckmans
+
+## Multiple Databases in one Query
+- Already in preview
+- Will be released in v1.4
+
+## Remote Schema Permissions
+- currently: no authorization for remote schema, no headers rn
+- can add permissions to whitelist individual types/operations
+- show only join data authorised by the join
+- add constraints via presets using session variables
+
+## Postgres Volatile Functions as Mutations
+- create a postgres function that does a sort of validation when executing mutations(here article length)
+- can also use role based permissions and use hasura session variables in the funcs
+- ie provide a session argument
+- author id will be set using postgres func from the hasura func
+- gels wells with the table permissions as well
+
+## Data Dictionary
+- easy to understand various models and methods on APIs
+- Hasura POF: database, remote schema, action operations
+- model first not method first
+- 1000s of tables, tedious to look at data model
+- introspection query - exposes way more methods exposed than needed
+- information that is not available in introspection (eg - permissions)
+- capturing structured meta information about the models (docs)
+- 2 things:
+    - GraphQL API: metadata
+        - Role based: view of this information for a particular role
+    - React components
+
+## GraphQL Observability with Hasura
+- using Hasura pro metrics, we can see
+- can see in errors tab how many times an individual operation is leading to error
+- upcoming feature: Datadog integration allows to export operation logs to your Datadog dashboard
+
+# We also have two community demos this time:
+
+## Digitalising Planning Poker #SCRUM with Hasura by Bostjan Cigan
+- poker came
+- using a cron job to clear the data no longer needed (every 8 hours)
+- saved 85.5% time in developing the backend
+- can add any feature: project is OSS
+- GRAPHONNN!
+
+## Deploying Hasura on KintoHub in minutes Demo by Joseph
+- KintoHub: [https://www.kintohub.com](https://www.kintohub.com/)
+- host a dedicated hasura
+- can see CPU, Memory, Persistence volume size, deploy timeout
+- can see logs and High availability
+- build, deployment and logs all in one place
+- kinto cli to access the db
+- [https://docs.kintohub.com/getting-started/fullstack-example](https://docs.kintohub.com/getting-started/fullstack-example)
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+
 ## 27th August 2020 ([recording link](https://www.youtube.com/watch?v=tFtgy4mQ68o))
 
 *   **Moderators**: Marion, Vishwa
