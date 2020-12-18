@@ -2,26 +2,26 @@
 
 *   **Moderators**: Vishwa
 *   **Note Taker**: Shraddha Agrawal
-*   **Demos**: , Auke, Allison, Gavin, Ryan Berckmans
+*   **Demos**: Tiru, Gavin, Shahidh, Bostjan, Joseph
 
-## Multiple Databases in one Query
+## Multiple Databases in one Query by Tiru
 - Already in preview
 - Will be released in v1.4
 
-## Remote Schema Permissions
+## Remote Schema Permissions by Tiru
 - currently: no authorization for remote schema, no headers rn
 - can add permissions to whitelist individual types/operations
 - show only join data authorised by the join
 - add constraints via presets using session variables
 
-## Postgres Volatile Functions as Mutations
+## Postgres Volatile Functions as Mutations by Tiru
 - create a postgres function that does a sort of validation when executing mutations(here article length)
 - can also use role based permissions and use hasura session variables in the funcs
 - ie provide a session argument
 - author id will be set using postgres func from the hasura func
 - gels wells with the table permissions as well
 
-## Data Dictionary
+## Data Dictionary by Gavin
 - easy to understand various models and methods on APIs
 - Hasura POF: database, remote schema, action operations
 - model first not method first
@@ -34,7 +34,7 @@
         - Role based: view of this information for a particular role
     - React components
 
-## GraphQL Observability with Hasura
+## GraphQL Observability with Hasura by Shahidh
 - using Hasura pro metrics, we can see
 - can see in errors tab how many times an individual operation is leading to error
 - upcoming feature: Datadog integration allows to export operation logs to your Datadog dashboard
