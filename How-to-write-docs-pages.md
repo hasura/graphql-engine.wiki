@@ -71,7 +71,7 @@ An example of a reference page can be found [here](https://hasura.io/docs/1.0/gr
 
 ##### Guide
 
-A guide is a page where a workflow is described. The user can follow a set of instructions to learn how something works. A guide might consist of several features.
+A guide is a page where a workflow is described. The user can follow a set of instructions to learn how something works. A guide might consist of several features and shows how these work as a combination.
 
 Guides usually include a number of steps to achieve a certain goal, with subtitles `Step 1: Do a`, `Step 2: Do b`.
 
