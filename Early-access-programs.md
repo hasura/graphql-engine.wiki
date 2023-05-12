@@ -1,5 +1,3 @@
-# Early access programs
-
 ## Context
 
 We're listing here all features that are open for early access. We'd love for you to try out these features and provide us with feedback. This will allow us to make sure we can provide the best possible developer experience.
