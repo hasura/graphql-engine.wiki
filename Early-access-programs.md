@@ -12,7 +12,7 @@ We're listing here all features that are open for early access. We'd love for yo
 
 We're currently working on the next Hasura version. You can find the roadmap and planned issues on [this milestone](https://github.com/hasura/graphql-engine/milestone/42).
 
-[Sign up here](https://docs.google.com/forms/d/e/1FAIpQLScBRr5-r48FVgFQ3225kVSNXKxaol8tRqHLWMlfwUj4rWReQQ/viewform).
+[Sign up here](https://hasura.io/ddn).
 
 ### MongoDB
 
